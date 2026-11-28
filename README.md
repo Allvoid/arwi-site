@@ -26,7 +26,7 @@ for GitHub Pages: no build step, no dependencies (fonts come from Google Fonts a
 
 Every card on the site is an ArWi window (`.awin`: a title bar with a dot, the title and the window buttons, then the
 body), the same as the three cards on the home page. Every tile reacts to hover (accent border and glow, lit title bar,
-red close button, glowing number, slightly bigger icon); only cards that are links lift. Nothing tilts, and there is no
+red close button, glowing number, slightly bigger icon); card text stays in place. Nothing tilts, and there is no
 light spot following the cursor (removed 20.11).
 
 ## Scripts
