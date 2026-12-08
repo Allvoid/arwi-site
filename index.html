@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Ar — ArWi, Arsound и моды RimWorld</title>
-<meta name="description" content="Три проекта одного автора: ArWi — рабочий стол Windows, Arsound — SoundCloud без рекламы на Android, моды для RimWorld. Выберите, за чем пришли.">
+<meta name="description" content="Три проекта одного автора: ArWi — рабочий стол Windows, Arsound — SoundCloud без рекламы на Android, моды для RimWorld. Arsound и моды бесплатны, ArWi выйдет в Steam.">
 <meta property="og:title" content="Ar — ArWi, Arsound и моды RimWorld">
-<meta property="og:description" content="ArWi, Arsound и моды RimWorld. Выберите проект и цель — сайт сразу откроет нужное.">
+<meta property="og:description" content="ArWi, Arsound и моды RimWorld на одном сайте. Нажмите на проект — откроется его страница.">
 <meta property="og:image" content="assets/og.jpg">
 <meta name="theme-color" content="#1b1f27">
 <!-- the page is dark by design: keep browsers and dark-mode extensions from inverting the light themes in the builder -->
@@ -17,8 +17,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@200;400;500;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@200;400;500;700&display=swap" rel="stylesheet"></noscript>
-<script>try{if(localStorage.getItem("arwi-lang")!=="ru")document.documentElement.classList.add("i18n-wait")}catch(e){document.documentElement.classList.add("i18n-wait")}setTimeout(function(){document.documentElement.classList.remove("i18n-wait")},2500)</script>
-<link rel="stylesheet" href="css/style.css?v=29">
+<script>document.documentElement.classList.add("js");try{if(localStorage.getItem("arwi-lang")!=="ru")document.documentElement.classList.add("i18n-wait")}catch(e){document.documentElement.classList.add("i18n-wait")}setTimeout(function(){document.documentElement.classList.remove("i18n-wait")},2500)</script>
+<link rel="stylesheet" href="css/style.css?v=31">
 </head>
 <body class="hub-page">
 
@@ -31,6 +31,7 @@
     <a href="arwi.html">ArWi</a>
     <a href="arsound.html">Arsound</a>
     <a href="rimworld.html">RimWorld</a>
+    <a href="support.html">Поддержать</a>
     <a class="nav-cta" href="https://github.com/Allvoid" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <div class="lang" role="group" aria-label="Language / Язык"><span class="lang-ink"></span><button type="button" data-lang="en">EN</button><button type="button" data-lang="ru">RU</button></div>
@@ -40,56 +41,46 @@
 
 <main id="main">
 
-<!-- ============ RECEPTION ============ -->
+<!-- ============ HERO ============ -->
 <section class="hero hub-hero">
   <div class="hero-bg hub-bg" aria-hidden="true"></div>
   <div class="hub-inner">
     <div class="hub-copy">
       <span class="pill reveal"><span class="dot"></span> Три проекта · один автор</span>
-      <h1 class="reveal">За чем вы <span class="grad">пришли?</span></h1>
-      <p class="lead reveal">Здесь Arsound, ArWi и моды для RimWorld. Скажите, за чем пришли, — и я сразу открою нужное.</p>
+      <h1 class="reveal">Выберите <span class="grad">проект</span></h1>
+      <p class="lead reveal">ArWi для Windows, Arsound для Android и моды для RimWorld живут на одном сайте. Нажмите на нужный проект — и откроется его страница.</p>
       <ul class="hub-points reveal">
-        <li><b>Бесплатно</b><span>Arsound и моды</span></li>
-        <li><b>Открытый код</b><span>Arsound на GitHub</span></li>
-        <li><b>Один автор</b><span>без студии</span></li>
+        <li><b>Бесплатно</b><span>Arsound и моды RimWorld</span></li>
+        <li><b>Открытый код</b><span>Arsound и часть модов</span></li>
+        <li><b>В разработке</b><span>ArWi · выход в Steam</span></li>
       </ul>
     </div>
 
     <div class="awin recv reveal" id="recv">
-      <div class="awin-head"><span class="logo-mark"></span><span class="awin-title">Приёмная</span><i></i><i></i><i></i></div>
+      <div class="awin-head"><span class="logo-mark"></span><span class="awin-title">Проекты</span><i></i><i></i><i></i></div>
       <div class="awin-body">
-        <p class="recv-q">С чем вы пришли?</p>
-        <div class="recv-projects" id="recvProjects" role="group" aria-label="Проект">
-          <a class="recv-proj" href="arsound.html" data-project="arsound">
+        <p class="recv-q">Открыть проект</p>
+        <nav class="recv-projects" id="recvProjects" aria-label="Проекты">
+          <a class="recv-proj" href="arsound.html">
             <span class="rp-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4M8 7v10M12 4v16M16 8v8M20 6v12"/></svg></span>
             <b>Arsound</b>
             <small>SoundCloud без рекламы: скачивание, своя музыка, «Моя волна».</small>
             <em>Android</em>
           </a>
-          <a class="recv-proj" href="arwi.html" data-project="arwi">
+          <a class="recv-proj" href="arwi.html">
             <span class="rp-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4M7 9h3M7 12h6"/></svg></span>
             <b>ArWi</b>
             <small>Свой бар, виджеты, темы и живые обои вместо панели задач.</small>
             <em>Windows</em>
           </a>
-          <a class="recv-proj" href="rimworld.html" data-project="rimworld">
+          <a class="recv-proj" href="rimworld.html">
             <span class="rp-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6.5"/><path d="M3.5 14.5c4.5 2.4 12 1.2 17-3.2M8.7 3.8c2.6 4.4 2.6 12 0 16.4"/></svg></span>
             <b>Моды RimWorld</b>
             <small>Небольшие моды и большое семейство ArPerfidy.</small>
-            <em>1.6 · 1.7</em>
+            <em>Steam</em>
           </a>
-        </div>
-
-        <div class="recv-intent" id="recvIntent" hidden>
-          <p class="recv-q">Что нужно?</p>
-          <div class="recv-intents" id="recvIntents" role="group" aria-label="Цель"></div>
-          <div class="recv-go">
-            <a class="btn btn-accent" id="recvGo" href="arsound.html">Показать</a>
-            <button class="recv-reset" type="button" id="recvReset">Выбрать другое</button>
-          </div>
-        </div>
-
-        <p class="recv-skip"><a href="#projects">Или посмотрите всё сразу</a></p>
+        </nav>
+        <p class="recv-skip"><a href="#projects">Или посмотрите все проекты ниже</a></p>
       </div>
     </div>
   </div>
@@ -107,7 +98,7 @@
         <div class="awin-head"><span class="awin-dot" style="--c:#6cb2f5"></span><span class="awin-title">Arsound</span><i></i><i></i><i></i></div>
         <div class="awin-body">
           <div class="proj-art pa-arsound" aria-hidden="true">
-            <svg class="pa-wave" viewBox="0 0 30 20"><g fill="currentColor"><rect x="0" y="9" width="3" height="8" rx="1.5"/><rect x="5" y="5" width="3" height="12" rx="1.5"/><rect x="10" y="1" width="3" height="16" rx="1.5"/><rect x="15" y="6" width="3" height="11" rx="1.5"/><rect x="20" y="3" width="3" height="14" rx="1.5"/><rect x="25" y="8" width="3" height="9" rx="1.5"/></g></svg>
+            <div class="pa-wave" data-pause-offscreen><i></i><i></i><i></i><i></i><i></i><i></i></div>
             <span class="pa-ring"></span>
           </div>
           <span class="tag">Android · бесплатно</span>
@@ -127,7 +118,7 @@
           <span class="tag">Windows 10 и 11 · в разработке</span>
           <h3>Свой рабочий стол</h3>
           <p>Бар вместо панели задач, панели виджетов, темы, живые обои и мини-папки. Нативное ядро на C++ без браузера внутри — и почти без нагрузки.</p>
-          <div class="proj-facts"><span>Демо в браузере</span><span>13 тем</span></div>
+          <div class="proj-facts"><span>Демо в браузере</span><span>Темы и виджеты</span></div>
           <span class="awin-open">Открыть ArWi</span>
         </div>
       </a>
@@ -136,12 +127,12 @@
         <div class="awin-head"><span class="awin-dot" style="--c:#d8a657"></span><span class="awin-title">RimWorld</span><i></i><i></i><i></i></div>
         <div class="awin-body">
           <div class="proj-art pa-rim" aria-hidden="true">
-            <div class="pa-row"><i style="--c:#d8a657"></i><span>ArPerfidy: Belial</span><em>1.7</em></div>
-            <div class="pa-row"><i style="--c:#b48ead"></i><span>ArPerfidy: Spies</span><em>1.7</em></div>
-            <div class="pa-row"><i style="--c:#a3be8c"></i><span>Ar: Mod Folders</span><em>1.7</em></div>
-            <div class="pa-row"><i style="--c:#88c0d0"></i><span>Ar: Implant Salvage</span><em>1.7</em></div>
+            <div class="pa-row"><i style="--c:#d8a657"></i><span>ArPerfidy: Belial</span></div>
+            <div class="pa-row"><i style="--c:#b48ead"></i><span>ArPerfidy: Spies</span></div>
+            <div class="pa-row"><i style="--c:#a3be8c"></i><span>Ar: Mod Folders</span></div>
+            <div class="pa-row"><i style="--c:#88c0d0"></i><span>Ar: Implant Salvage</span></div>
           </div>
-          <span class="tag">RimWorld 1.6 и 1.7 · бесплатно</span>
+          <span class="tag">RimWorld · бесплатно</span>
           <h3>Моды для колонии</h3>
           <p>Небольшие моды, которые убирают раздражающее, и ArPerfidy — большая история с рассказчицей, шпионами и живыми поселениями.</p>
           <div class="proj-facts"><span>Steam Workshop</span><span>Harmony</span></div>
@@ -151,9 +142,9 @@
     </div>
 
     <div class="status-row reveal">
-      <div class="status-cell"><b>ArWi</b><span>В разработке · релиз зимой в Steam</span></div>
-      <div class="status-cell"><b>Arsound</b><span>1.3.6 · SoundCloud 2026.12.03</span></div>
-      <div class="status-cell"><b>RimWorld</b><span>ArPerfidy и моды · 1.6 и 1.7</span></div>
+      <div class="status-cell"><b>ArWi</b><span>Windows · Steam</span></div>
+      <div class="status-cell"><b>Arsound</b><span>Android · Telegram и GitHub</span></div>
+      <div class="status-cell"><b>RimWorld</b><span>Моды · Steam Workshop</span></div>
     </div>
   </div>
 </section>
@@ -162,7 +153,7 @@
 <section class="section section-alt" id="about">
   <div class="wrap">
     <p class="kicker reveal">Общее</p>
-    <h2 class="reveal">Только проекты</h2>
+    <h2 class="reveal">Ничего лишнего</h2>
     <p class="sub reveal">Здесь нет ничего, кроме описаний, возможностей и ссылок туда, где всё это можно получить.</p>
 
     <div class="awin-grid values">
@@ -171,7 +162,7 @@
         <div class="awin-body">
           <div class="pillar-ico"><svg viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 7 3 9H3c0-2 3-2 3-9"/><path d="M10 21a2 2 0 0 0 4 0"/><path d="m3 3 18 18"/></svg></div>
           <h3>Ничего не мешает</h3>
-          <p>Ни баннеров, ни аудиорекламы, ни навязанных подписок. Arsound и моды — бесплатны.</p>
+          <p>Ни баннеров, ни аудиорекламы, ни навязанных подписок. Arsound и моды RimWorld бесплатны; ArWi выйдет в Steam.</p>
         </div>
       </article>
       <article class="awin pillar reveal">
@@ -179,15 +170,15 @@
         <div class="awin-body">
           <div class="pillar-ico"><svg viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></div>
           <h3>Можно проверить</h3>
-          <p>Arsound и большинство модов лежат на GitHub: можно собрать самому, проверить код и предложить правку.</p>
+          <p>Arsound открыт полностью, у части модов RimWorld исходники тоже на GitHub: можно собрать самому, проверить код и предложить правку. Код ArWi закрыт.</p>
         </div>
       </article>
       <article class="awin pillar reveal">
         <div class="awin-head"><span class="awin-dot" style="--c:var(--accent)"></span><span class="awin-title">Один автор</span><i></i><i></i><i></i></div>
         <div class="awin-body">
           <div class="pillar-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></div>
-          <h3>Без студии</h3>
-          <p>Ни инвесторов, ни отдела маркетинга. Проекты делаются потому, что ими должно быть удобно пользоваться.</p>
+          <h3>Один разработчик</h3>
+          <p>Проекты делает один разработчик. Бесплатные он делает для сообщества, платные помогают ему продолжать работу.</p>
         </div>
       </article>
     </div>
@@ -195,12 +186,13 @@
     <div class="cta-band reveal">
       <div>
         <p class="kicker">Связь</p>
-        <h2>Новости и баги</h2>
+        <h2>Новости и обратная связь</h2>
         <p>Обновления выходят в Telegram, код и вопросы — на GitHub. Пишите, что сломалось и чего не хватает.</p>
       </div>
       <div class="cta-actions">
         <a class="btn btn-accent" href="https://t.me/ArWiApp" target="_blank" rel="noopener">ArWi в Telegram</a>
         <a class="btn btn-ghost" href="https://t.me/arsound_git" target="_blank" rel="noopener">Arsound в Telegram</a>
+        <a class="btn btn-ghost" href="support.html">Поддержать</a>
         <a class="btn btn-ghost" href="https://github.com/Allvoid" target="_blank" rel="noopener">GitHub</a>
       </div>
     </div>
@@ -217,8 +209,7 @@
   </div>
 </footer>
 
-<script src="js/i18n.js?v=29"></script>
-<script src="js/site.js?v=29"></script>
-<script src="js/hub.js?v=3"></script>
+<script src="js/i18n.js?v=31"></script>
+<script src="js/site.js?v=30"></script>
 </body>
 </html>

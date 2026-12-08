@@ -6,7 +6,7 @@
 <title>ArWi — рабочий стол Windows, собранный под вас</title>
 <meta name="description" content="ArWi — приложение для кастомизации Windows: свой бар, панели виджетов, темы, обои и мини-папки. Нативное ядро без WebView — красиво и легко для системы.">
 <meta property="og:title" content="ArWi — рабочий стол Windows, собранный под вас">
-<meta property="og:description" content="Свой бар, виджеты, 13 тем, живые обои. Нативное ядро без WebView. Соберите свой стол прямо на сайте.">
+<meta property="og:description" content="Свой бар, виджеты, темы, живые обои. Нативное ядро без WebView. Соберите свой стол прямо на сайте.">
 <meta property="og:image" content="assets/og.jpg">
 <meta name="theme-color" content="#1b1f27">
 <!-- the page is dark by design: keep browsers and dark-mode extensions from inverting the light themes in the builder -->
@@ -17,8 +17,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@200;400;500;700&family=Manrope:wght@400;600;800&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@200;400;500;700&family=Manrope:wght@400;600;800&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet"></noscript>
-<script>try{if(localStorage.getItem("arwi-lang")!=="ru")document.documentElement.classList.add("i18n-wait")}catch(e){document.documentElement.classList.add("i18n-wait")}setTimeout(function(){document.documentElement.classList.remove("i18n-wait")},2500)</script>
-<link rel="stylesheet" href="css/style.css?v=29">
+<script>document.documentElement.classList.add("js");try{if(localStorage.getItem("arwi-lang")!=="ru")document.documentElement.classList.add("i18n-wait")}catch(e){document.documentElement.classList.add("i18n-wait")}setTimeout(function(){document.documentElement.classList.remove("i18n-wait")},2500)</script>
+<link rel="stylesheet" href="css/style.css?v=31">
 </head>
 <body>
 
@@ -29,6 +29,7 @@
     <a href="arwi.html" aria-current="page">ArWi</a>
     <a href="arsound.html">Arsound</a>
     <a href="rimworld.html">RimWorld</a>
+    <a href="support.html">Поддержать</a>
     <a class="nav-cta" href="https://t.me/ArWiApp" target="_blank" rel="noopener">Telegram</a>
   </nav>
   <div class="lang" role="group" aria-label="Language / Язык"><span class="lang-ink"></span><button type="button" data-lang="en">EN</button><button type="button" data-lang="ru">RU</button></div>
@@ -43,7 +44,7 @@
   <div class="hero-bg" aria-hidden="true"><div class="hero-wall"></div><div class="hero-glow"></div></div>
   <div class="hero-inner">
     <div class="hero-text">
-      <span class="pill reveal"><span class="dot"></span> В разработке · релиз зимой в Steam</span>
+      <span class="pill reveal"><span class="dot"></span> В разработке · выход в Steam</span>
       <h1 class="reveal">Привет! Это <span class="grad">ArWi</span></h1>
       <p class="lead reveal">Приложение для кастомизации Windows 10 и 11. Свой бар вместо панели задач, панели виджетов, темы, живые обои и мини-папки. И всё это — почти без нагрузки на компьютер.</p>
       <div class="hero-cta reveal">
@@ -74,7 +75,7 @@
         <div class="status-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M3 12h3M18 12h3M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/><circle cx="12" cy="12" r="3.2"/></svg></div>
         <div class="status-text">
           <h2>ArWi ещё в разработке</h2>
-          <p>Скачать приложение пока нельзя. Релиз планируется зимой в Steam.</p>
+          <p>Скачать приложение пока нельзя. Релиз планируется в Steam.</p>
           <p>Чтобы следить за разработкой и первыми узнать о выходе, подпишитесь на Telegram-канал.</p>
           <div class="hero-cta">
             <a class="btn btn-accent btn-sm" href="https://t.me/ArWiApp" target="_blank" rel="noopener">Перейти в Telegram</a>
@@ -266,11 +267,11 @@
 <section class="section" id="themes">
   <div class="wrap">
     <p class="kicker reveal">Темы</p>
-    <h2 class="reveal">13 встроенных тем — и это верхушка айсберга</h2>
+    <h2 class="reveal">Встроенные темы — и это верхушка айсберга</h2>
     <p class="sub reveal">Тема в ArWi — это целый образ: палитра, стиль карточек, обои, логотип и форма бара, оформление папок и даже системных меню. Сменили тему — сменился весь стол. Нажмите на любую, чтобы примерить её в демо.</p>
     <figure class="real reveal">
       <div class="real-frame"><video id="realVideo" src="assets/real-themes.mp4?v=2" poster="assets/real-themes.jpg?v=2" muted loop playsinline preload="none"></video><span class="real-badge"><span class="dot"></span> Вживую</span></div>
-      <figcaption>Это не макет: все 13 тем подряд на настоящем рабочем столе с ArWi. Бар, обои и мини-папки меняются вместе с темой.</figcaption>
+      <figcaption>Это не макет: все темы подряд на настоящем рабочем столе с ArWi. Бар, обои и мини-папки меняются вместе с темой.</figcaption>
     </figure>
     <div class="theme-gallery" id="themeGallery"></div>
 
@@ -340,14 +341,14 @@
 <footer class="footer">
   <div class="wrap foot">
     <a class="brand" href="index.html"><span class="logo-mark"></span><span>Ar</span></a>
-    <p>Приложение для кастомизации Windows 10 и 11. В разработке, релиз зимой в Steam.</p>
-    <nav class="foot-links"><a href="index.html">Проекты</a><a href="demo.html">Демо</a><a href="articles.html">Статьи</a></nav>
+    <p>Приложение для кастомизации Windows 10 и 11. В разработке, релиз в Steam.</p>
+    <nav class="foot-links"><a href="index.html">Проекты</a><a href="arsound.html">Arsound</a><a href="rimworld.html">RimWorld</a><a href="demo.html">Демо</a><a href="articles.html">Статьи</a></nav>
     <a href="https://t.me/ArWiApp" target="_blank" rel="noopener">t.me/ArWiApp</a>
   </div>
 </footer>
 
 <script src="js/themes.js?v=29"></script>
-<script src="js/i18n.js?v=29"></script>
-<script src="js/site.js?v=29"></script>
+<script src="js/i18n.js?v=31"></script>
+<script src="js/site.js?v=30"></script>
 </body>
 </html>

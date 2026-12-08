@@ -6,7 +6,7 @@
 <title>Arsound — SoundCloud без рекламы на Android</title>
 <meta name="description" content="Arsound — мод для SoundCloud на Android: без рекламы и подписок, скачивание треков, своя музыка, «Моя волна», плеер и темы. APK в Telegram, код на GitHub.">
 <meta property="og:title" content="Arsound — SoundCloud без рекламы на Android">
-<meta property="og:description" content="Ни рекламы, ни Go: скачивание треков, офлайн-музыка, «Моя волна», эквалайзер и 8 тем. Нужен 64-битный Android 12L+.">
+<meta property="og:description" content="Ни рекламы, ни Go: скачивание треков, офлайн-музыка, «Моя волна» и эквалайзер. APK в Telegram, код на GitHub.">
 <meta property="og:image" content="assets/og.jpg">
 <meta name="theme-color" content="#1b1f27">
 <meta name="color-scheme" content="dark">
@@ -16,8 +16,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@200;400;500;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@200;400;500;700&display=swap" rel="stylesheet"></noscript>
-<script>try{if(localStorage.getItem("arwi-lang")!=="ru")document.documentElement.classList.add("i18n-wait")}catch(e){document.documentElement.classList.add("i18n-wait")}setTimeout(function(){document.documentElement.classList.remove("i18n-wait")},2500)</script>
-<link rel="stylesheet" href="css/style.css?v=29">
+<script>document.documentElement.classList.add("js");try{if(localStorage.getItem("arwi-lang")!=="ru")document.documentElement.classList.add("i18n-wait")}catch(e){document.documentElement.classList.add("i18n-wait")}setTimeout(function(){document.documentElement.classList.remove("i18n-wait")},2500)</script>
+<link rel="stylesheet" href="css/style.css?v=31">
 </head>
 <body class="project-page">
 
@@ -30,6 +30,7 @@
     <a href="arwi.html">ArWi</a>
     <a href="arsound.html" aria-current="page">Arsound</a>
     <a href="rimworld.html">RimWorld</a>
+    <a href="support.html">Поддержать</a>
     <a class="nav-cta" href="https://t.me/arsound_git" target="_blank" rel="noopener">Telegram</a>
   </nav>
   <div class="lang" role="group" aria-label="Language / Язык"><span class="lang-ink"></span><button type="button" data-lang="en">EN</button><button type="button" data-lang="ru">RU</button></div>
@@ -44,7 +45,7 @@
   <div class="hero-bg hub-bg" aria-hidden="true"></div>
   <div class="hero-inner">
     <div class="hero-text">
-      <span class="pill reveal"><span class="dot"></span> Android · SoundCloud 2026.12.03</span>
+      <span class="pill reveal"><span class="dot"></span> Android · SoundCloud без рекламы</span>
       <h1 class="reveal">SoundCloud <span class="grad">без рекламы</span></h1>
       <p class="lead reveal">Мод для SoundCloud на Android: ни рекламы, ни предложений подписки. Скачивайте треки, слушайте без интернета, добавляйте свою музыку и включайте «Мою волну».</p>
       <div class="hero-cta reveal">
@@ -52,10 +53,10 @@
         <a class="btn btn-ghost" href="https://github.com/Allvoid/arsound" target="_blank" rel="noopener">Исходный код</a>
       </div>
       <ul class="hero-facts reveal">
-        <li><b>1.3.6</b><span>версия</span></li>
-        <li><b>2026.12.03</b><span>SoundCloud</span></li>
-        <li><b>arm64 · x86_64</b><span>64-битный телефон</span></li>
-        <li><b>Android 12L+</b><span>система</span></li>
+        <li><b>Без рекламы</b><span>ни баннеров, ни аудио</span></li>
+        <li><b>Офлайн</b><span>скачанное играет без сети</span></li>
+        <li><b>Своя музыка</b><span>файлы с телефона</span></li>
+        <li><b>Открытый код</b><span>на GitHub</span></li>
       </ul>
     </div>
     <div class="hero-art reveal" aria-hidden="true">
@@ -63,13 +64,13 @@
         <div class="phone">
           <div class="phone-screen">
             <svg class="phone-logo" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 13h25"/><path d="M22 13c-1 10-5 16-11 21"/><path d="M17 22c8 0 12 3 12 9 0 4-2 7-5 9"/></svg>
-            <div class="phone-wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="phone-wave" data-pause-offscreen><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
             <span class="phone-caption">Arsound</span>
             <div class="phone-bar"><i></i></div>
           </div>
         </div>
-        <span class="phone-badge b1">без рекламы</span>
-        <span class="phone-badge b2">офлайн-треки</span>
+        <span class="phone-badge b1" data-pause-offscreen>без рекламы</span>
+        <span class="phone-badge b2" data-pause-offscreen>офлайн-треки</span>
       </div>
     </div>
   </div>
@@ -124,7 +125,7 @@
         <div class="awin-body">
           <div class="feat-ico"><svg viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2.5"/><circle cx="10" cy="17" r="2.5"/></svg></div>
           <h3>Звук под себя</h3>
-          <p>21 пресет эквалайзера, преамп, slowed и sped up, реверб, бас, плавные переходы, таймер сна и текст песни.</p>
+          <p>Пресеты эквалайзера, преамп, slowed и sped up, реверб, бас, плавные переходы, таймер сна и текст песни.</p>
         </div>
       </article>
 
@@ -132,7 +133,7 @@
         <div class="awin-head"><span class="awin-dot" style="--c:#6cb2f5"></span><span class="awin-title">Оформление</span><i></i><i></i><i></i></div>
         <div class="awin-body">
           <div class="feat-ico"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18c1 0 1.6-.8 1.6-1.6 0-.5-.2-.8-.4-1.1-.3-.3-.4-.7-.4-1.1 0-.9.7-1.6 1.6-1.6H16a5 5 0 0 0 5-5C21 6.6 17 3 12 3Z"/><circle cx="7.5" cy="11" r="1.3"/><circle cx="10" cy="7.3" r="1.3"/><circle cx="14.5" cy="7.3" r="1.3"/></svg></div>
-          <h3>Восемь тем</h3>
+          <h3>Свои темы</h3>
           <p>Свои анимации, обои из Wallhaven и Wikimedia Commons, шрифт, иконка и карточки. Каждая тема меняет не только цвет.</p>
         </div>
       </article>
@@ -150,9 +151,9 @@
         <p>Метро, самолёт, дача с плохим сигналом: музыка остаётся. Arsound хранит файлы на телефоне и открывает библиотеку из памяти, а не из сети.</p>
         <ul class="ticks">
           <li>Плейлисты, лайки и обложки библиотеки открываются без интернета</li>
-          <li>Следующий трек загружается заранее — на Wi-Fi или в мобильной сети</li>
-          <li>Оборванный трек плеер повторяет сам</li>
-          <li>Скачанное не удаляется, даже если SoundCloud убрал трек из каталога</li>
+          <li>Следующий трек загружается заранее: даже при плохом соединении вы не заметите разницы</li>
+          <li>Скачанное играет и при глушении или блокировке интернета</li>
+          <li>Скачанное не удаляется, даже если трек удалён с сервиса</li>
         </ul>
       </div>
       <div class="spot-art" aria-hidden="true">
@@ -188,12 +189,12 @@
       <li class="reveal">
         <div>
           <h3>Пропатчите SoundCloud</h3>
-          <p>В Manager откройте «Приложения» → SoundCloud → «Патч». Он сам скачает нужную версию 2026.12.03, пропатчит и предложит установить.</p>
+          <p>В Manager откройте «Приложения» → SoundCloud → «Патч». Он сам скачает нужную версию SoundCloud, пропатчит и предложит установить.</p>
         </div>
       </li>
     </ol>
 
-    <p class="install-note reveal"><b>Нужен 64-битный телефон.</b> В SoundCloud 2026.12.03 библиотеки только под arm64-v8a и x86_64. По умолчанию нужен Android 12L (API 32); на более старую систему можно поставить экспериментальным патчем. Оригинальный SoundCloud удалять не нужно: Arsound встаёт отдельным приложением.</p>
+    <p class="install-note reveal"><b>Нужен 64-битный телефон.</b> SoundCloud выходит только с 64-битными библиотеками. Если ваша версия Android старее поддерживаемой, есть экспериментальный патч. Оригинальный SoundCloud удалять не нужно: Arsound встаёт отдельным приложением.</p>
     <p class="more-link reveal"><a href="https://github.com/Allvoid/arsound/releases/latest" target="_blank" rel="noopener">Подробная инструкция в последнем релизе</a></p>
   </div>
 </section>
@@ -232,13 +233,32 @@
       <div>
         <p class="kicker">Где взять</p>
         <h2>Скачать Arsound</h2>
-        <p>APK каждой версии — в Telegram. Код, патчи и релизы — на GitHub. Ошибки и идеи — в бот.</p>
+        <p>APK каждой версии — в Telegram. Код, патчи и релизы — на GitHub. Ошибки и идеи присылайте в бот.</p>
       </div>
       <div class="cta-actions">
         <a class="btn btn-accent" href="https://t.me/arsound_git" target="_blank" rel="noopener">Скачать APK</a>
         <a class="btn btn-ghost" href="https://github.com/Allvoid/arsound" target="_blank" rel="noopener">GitHub</a>
         <a class="btn btn-ghost" href="https://t.me/ArapplicationsBot" target="_blank" rel="noopener">@ArapplicationsBot</a>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ OTHER PROJECTS ============ -->
+<section class="section other-projects">
+  <div class="wrap">
+    <p class="kicker reveal">Другие проекты</p>
+    <div class="other-grid">
+      <a class="other-card reveal" href="arwi.html">
+        <span class="other-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4M7 9h3M7 12h6"/></svg></span>
+        <span><b>ArWi</b><small>Свой рабочий стол для Windows 10 и 11</small></span>
+        <em>→</em>
+      </a>
+      <a class="other-card reveal" href="rimworld.html">
+        <span class="other-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6.5"/><path d="M3.5 14.5c4.5 2.4 12 1.2 17-3.2M8.7 3.8c2.6 4.4 2.6 12 0 16.4"/></svg></span>
+        <span><b>Моды RimWorld</b><small>ArPerfidy и небольшие моды</small></span>
+        <em>→</em>
+      </a>
     </div>
   </div>
 </section>
@@ -254,7 +274,7 @@
   </div>
 </footer>
 
-<script src="js/i18n.js?v=29"></script>
-<script src="js/site.js?v=29"></script>
+<script src="js/i18n.js?v=31"></script>
+<script src="js/site.js?v=30"></script>
 </body>
 </html>

@@ -1,5 +1,6 @@
-/* ArWi site: effects shared by every page (nav, reveal on scroll, card spotlight, the demo bar wave, the theme gallery,
-   the typed "theme as code" demo, the real footage, the hero clock). The builder itself lives in app.js (demo.html only). */
+/* ArWi site: effects shared by every page (nav, reveal on scroll, the demo bar wave, the theme gallery, the typed
+   "theme as code" demo, the real footage, the hero clock, pausing decorations off screen). The builder itself lives in
+   app.js (demo.html only). */
 (() => {
 'use strict';
 
@@ -37,9 +38,22 @@ addEventListener('scroll', onScroll, { passive: true }); onScroll();
   addEventListener('resize', () => { if (innerWidth > 860) set(false); }, { passive: true });
 })();
 
-// reveal on scroll
-const io = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } }), { threshold: .12, rootMargin: '0px 0px -40px 0px' });
-$$('.reveal, .engine').forEach(el => io.observe(el));
+// reveal on scroll; without IntersectionObserver everything is simply shown at once
+const io = 'IntersectionObserver' in window
+  ? new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } }), { threshold: .12, rootMargin: '0px 0px -40px 0px' })
+  : null;
+$$('.reveal, .engine').forEach(el => io ? io.observe(el) : el.classList.add('in'));
+
+// endless decorations run only while they are on screen: off screen the browser stops painting them altogether
+(() => {
+  const els = $$('[data-pause-offscreen]');
+  if (!els.length || !('IntersectionObserver' in window)) return;
+  const ioAnim = new IntersectionObserver(
+    es => es.forEach(en => en.target.classList.toggle('anim-paused', !en.isIntersecting)),
+    { rootMargin: '120px' }
+  );
+  els.forEach(el => ioAnim.observe(el));
+})();
 
 // dock wave on the feature card demo bar
 (() => {

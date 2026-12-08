@@ -224,11 +224,11 @@ const EN = {
   'Ссылка на сборку — в адресной строке': 'The link to your build is in the address bar',
 
   // themes section
-  '13 встроенных тем — и это верхушка айсберга': '13 built-in themes — and that’s the tip of the iceberg',
+  'Встроенные темы — и это верхушка айсберга': 'Built-in themes — and that’s the tip of the iceberg',
   'Тема в ArWi — это целый образ: палитра, стиль карточек, обои, логотип и форма бара, оформление папок и даже системных меню. Сменили тему — сменился весь стол. Нажмите на любую, чтобы примерить её в демо.':
     'A theme in ArWi is a whole look: palette, card style, wallpaper, the bar’s logo and shape, folder styling and even system menus. Change the theme and the whole desktop changes. Click any of them to try it in the demo.',
   'Вживую': 'Live',
-  'Это не макет: все 13 тем подряд на настоящем рабочем столе с ArWi. Бар, обои и мини-папки меняются вместе с темой.': 'Not a mock-up: all 13 themes in a row on a real desktop running ArWi. The bar, wallpaper and mini-folders change with the theme.',
+  'Это не макет: все темы подряд на настоящем рабочем столе с ArWi. Бар, обои и мини-папки меняются вместе с темой.': 'Not a mock-up: every theme in a row on a real desktop running ArWi. The bar, wallpaper and mini-folders change with the theme.',
   'Настройте под себя': 'Make it yours',
   'Любую тему можно скопировать в свою одной кнопкой и крутить дальше:': 'Any theme can be copied into your own with one button and tweaked further:',
   'цвета, градиенты, прозрачность панелей': 'colours, gradients, panel transparency',
@@ -266,7 +266,8 @@ const EN = {
   'Главная': 'Home',
   'Демо': 'Demo',
   'Статьи': 'Articles',
-  'В разработке · релиз зимой в Steam': 'In development · coming to Steam this winter',
+  'В разработке · выход в Steam': 'In development · coming to Steam',
+  'В разработке · релиз в Steam': 'In development · coming to Steam',
   'Привет! Это': 'Hi! This is',
   'Приложение для кастомизации Windows 10 и 11. Свой бар вместо панели задач, панели виджетов, темы, живые обои и мини-папки. И всё это — почти без нагрузки на компьютер.':
     'An app for customising Windows 10 and 11. Its own bar instead of the taskbar, widget panels, themes, live wallpapers and mini-folders. All of it with almost no load on your PC.',
@@ -274,7 +275,7 @@ const EN = {
   'С чего начать': 'Where to start',
   'Добро пожаловать': 'Welcome',
   'ArWi ещё в разработке': 'ArWi is still in development',
-  'Скачать приложение пока нельзя. Релиз планируется зимой в Steam.': 'You can’t download the app yet. The release is planned for this winter on Steam.',
+  'Скачать приложение пока нельзя. Релиз планируется в Steam.': 'You can’t download the app yet. The release is planned on Steam.',
   'Чтобы следить за разработкой и первыми узнать о выходе, подпишитесь на Telegram-канал.': 'To follow the development and be the first to hear about the release, join the Telegram channel. The channel is in Russian.',
   'Перейти в Telegram': 'Open Telegram',
   'Когда выход в Steam?': 'When is the Steam release?',
@@ -296,19 +297,19 @@ const EN = {
   'оперативной памяти в среднем, когда включено всё: бар, все виджеты, все мини-папки и статичные обои.': 'of RAM on average with everything on: the bar, all widgets, all mini-folders and a static wallpaper.',
   'Всё это вместе с живыми обоями — до 200 МБ': 'All of that plus live wallpapers — up to 200 MB',
   'Подробнее о потреблении ресурсов': 'More about resource use',
-  'Приложение для кастомизации Windows 10 и 11. В разработке, релиз зимой в Steam.': 'An app for customising Windows 10 and 11. In development, coming to Steam this winter.',
+  'Приложение для кастомизации Windows 10 и 11. В разработке, релиз в Steam.': 'An app for customising Windows 10 and 11. In development, coming to Steam.',
 
   'ArWi — демо в браузере': 'ArWi — demo in your browser',
-  'Упрощённая модель ArWi прямо в браузере: темы, бар, виджеты и обои. Ничего не скачивается — ArWi ещё в разработке, релиз зимой в Steam.':
-    'A simplified model of ArWi right in your browser: themes, bar, widgets and wallpapers. Nothing is downloaded — ArWi is still in development, coming to Steam this winter.',
+  'Упрощённая модель ArWi прямо в браузере: темы, бар, виджеты и обои. Ничего не скачивается — ArWi ещё в разработке, релиз в Steam.':
+    'A simplified model of ArWi right in your browser: themes, bar, widgets and wallpapers. Nothing is downloaded — ArWi is still in development, coming to Steam.',
   'Демо в браузере': 'Demo in your browser',
   'Упрощённая модель ArWi': 'A simplified model of ArWi',
   'Примерно понять, что умеет приложение и как оно выглядит. Щёлкайте по бару, логотипу и лупе, таскайте окна, наводите на значки, меняйте тему и бар справа.':
     'Get a rough idea of what the app can do and how it looks. Click the bar, the logo and the magnifier, drag windows, hover over icons, change the theme and the bar on the right.',
   'Важно': 'Important',
   'Здесь ничего не скачивается и не устанавливается.': 'Nothing is downloaded or installed here.',
-  'Это интерактивный макет прямо на странице. Настоящий ArWi — программа для Windows 10 и 11. Она ещё в разработке, релиз планируется зимой в Steam.':
-    'This is an interactive mock-up right on the page. The real ArWi is a program for Windows 10 and 11. It is still in development; the release is planned for this winter on Steam.',
+  'Это интерактивный макет прямо на странице. Настоящий ArWi — программа для Windows 10 и 11. Она ещё в разработке, релиз планируется в Steam.':
+    'This is an interactive mock-up right on the page. The real ArWi is a program for Windows 10 and 11. It is still in development; the release is planned on Steam.',
   'Функций и настроек здесь мало. В самом ArWi почти всё, что вы видите (цвета, скругление, все модули, обои), можно выключить, настроить и поменять.':
     'There are few features and settings here. In ArWi itself almost everything you see (colours, rounding, every module, wallpapers) can be turned off, tuned and changed.',
   'Что можно настроить': 'What you can customise',
@@ -354,34 +355,36 @@ const EN = {
 
   // ===== hub (07.12) =====
   'Ar — ArWi, Arsound и моды RimWorld': 'Ar — ArWi, Arsound and RimWorld mods',
-  'Три проекта одного автора: ArWi — рабочий стол Windows, Arsound — SoundCloud без рекламы на Android, моды для RimWorld. Выберите, за чем пришли.':
-    'Three projects by one author: ArWi — a Windows desktop, Arsound — SoundCloud without ads on Android, RimWorld mods. Choose what you came for.',
-  'ArWi, Arsound и моды RimWorld. Выберите проект и цель — сайт сразу откроет нужное.':
-    'ArWi, Arsound and RimWorld mods. Pick a project and a goal — the site opens the right thing at once.',
+  'Три проекта одного автора: ArWi — рабочий стол Windows, Arsound — SoundCloud без рекламы на Android, моды для RimWorld. Arsound и моды бесплатны, ArWi выйдет в Steam.':
+    'Three projects by one author: ArWi — a Windows desktop, Arsound — SoundCloud without ads on Android, RimWorld mods. Arsound and the mods are free; ArWi is coming to Steam.',
+  'ArWi, Arsound и моды RimWorld на одном сайте. Нажмите на проект — откроется его страница.':
+    'ArWi, Arsound and RimWorld mods on one site. Click a project and its page opens.',
   'К содержанию': 'Skip to content',
   'Проекты': 'Projects',
   'Три проекта · один автор': 'Three projects · one author',
-  'За чем вы': 'What are you here',
-  'пришли?': 'for?',
-  'Здесь Arsound, ArWi и моды для RimWorld. Скажите, за чем пришли, — и я сразу открою нужное.':
-    'Arsound, ArWi and RimWorld mods live here. Tell me what you came for and I will open the right thing at once.',
+  'Выберите': 'Choose a',
+  'проект': 'project',
+  'ArWi для Windows, Arsound для Android и моды для RimWorld живут на одном сайте. Нажмите на нужный проект — и откроется его страница.':
+    'ArWi for Windows, Arsound for Android and RimWorld mods live on one site. Click the project you need and its page opens.',
   'Бесплатно': 'Free',
-  'Arsound и моды': 'Arsound and the mods',
+  'Arsound и моды RimWorld': 'Arsound and RimWorld mods',
   'Открытый код': 'Open source',
-  'Arsound на GitHub': 'Arsound on GitHub',
+  'Arsound и часть модов': 'Arsound and some of the mods',
+  'В разработке': 'In development',
+  'ArWi · выход в Steam': 'ArWi · coming to Steam',
   'Один автор': 'One author',
   'без студии': 'no studio',
-  'Приёмная': 'Reception',
-  'С чем вы пришли?': 'What did you come with?',
+  'Открыть проект': 'Open a project',
+  'Или посмотрите все проекты ниже': 'Or look at every project below',
+  'Другие проекты': 'Other projects',
+  'Свой рабочий стол для Windows 10 и 11': 'Your own desktop for Windows 10 and 11',
+  'ArPerfidy и небольшие моды': 'ArPerfidy and small mods',
+  'SoundCloud без рекламы на Android': 'SoundCloud without ads on Android',
   'SoundCloud без рекламы: скачивание, своя музыка, «Моя волна».': 'SoundCloud without ads: downloads, your own music, “My Wave”.',
   'Свой бар, виджеты, темы и живые обои вместо панели задач.': 'Your own bar, widgets, themes and live wallpapers instead of the taskbar.',
   'Моды RimWorld': 'RimWorld mods',
   'Небольшие моды и большое семейство ArPerfidy.': 'Small mods and the big ArPerfidy family.',
-  'Что нужно?': 'What do you need?',
   'Следить за новостями': 'Follow the news',
-  'Показать': 'Show me',
-  'Выбрать другое': 'Choose another',
-  'Или посмотрите всё сразу': 'Or look at everything at once',
   'Три проекта, один автор': 'Three projects, one author',
   'Разные вещи для разных мест: телефон, рабочий стол Windows и колония на краю галактики. Общее у них одно — сделаны без рекламы и навязывания.':
     'Different things for different places: a phone, a Windows desktop and a colony at the edge of the galaxy. They share one thing — made without ads or pushing.',
@@ -395,29 +398,31 @@ const EN = {
   'Свой рабочий стол': 'Your own desktop',
   'Бар вместо панели задач, панели виджетов, темы, живые обои и мини-папки. Нативное ядро на C++ без браузера внутри — и почти без нагрузки.':
     'A bar instead of the taskbar, widget panels, themes, live wallpapers and mini-folders. A native C++ core with no browser inside — and almost no load.',
-  '13 тем': '13 themes',
+  'Темы и виджеты': 'Themes and widgets',
   'Открыть ArWi': 'Open ArWi',
-  'RimWorld 1.6 и 1.7 · бесплатно': 'RimWorld 1.6 and 1.7 · free',
+  'RimWorld · бесплатно': 'RimWorld · free',
   'Моды для колонии': 'Mods for the colony',
   'Небольшие моды, которые убирают раздражающее, и ArPerfidy — большая история с рассказчицей, шпионами и живыми поселениями.':
     'Small mods that remove the annoying bits, and ArPerfidy — a big story with a storyteller, spies and living settlements.',
   'Открыть моды': 'Open the mods',
-  'ArPerfidy и моды · 1.6 и 1.7': 'ArPerfidy and mods · 1.6 and 1.7',
+  'Моды · Steam Workshop': 'Mods · Steam Workshop',
+  'Windows · Steam': 'Windows · Steam',
+  'Android · Telegram и GitHub': 'Android · Telegram and GitHub',
   'Общее': 'Shared',
-  'Только проекты': 'Just the projects',
+  'Ничего лишнего': 'Nothing extra',
   'Здесь нет ничего, кроме описаний, возможностей и ссылок туда, где всё это можно получить.':
     'Nothing here but descriptions, features and links to where you can get it all.',
   'Ничего не мешает': 'Nothing gets in the way',
-  'Ни баннеров, ни аудиорекламы, ни навязанных подписок. Arsound и моды — бесплатны.':
-    'No banners, no audio ads, no pushed subscriptions. Arsound and the mods are free.',
+  'Ни баннеров, ни аудиорекламы, ни навязанных подписок. Arsound и моды RimWorld бесплатны; ArWi выйдет в Steam.':
+    'No banners, no audio ads, no pushed subscriptions. Arsound and the RimWorld mods are free; ArWi is coming to Steam.',
   'Можно проверить': 'You can check it',
-  'Arsound и большинство модов лежат на GitHub: можно собрать самому, проверить код и предложить правку.':
-    'Arsound and most of the mods are on GitHub: you can build them yourself, read the code and suggest a fix.',
-  'Без студии': 'No studio',
-  'Ни инвесторов, ни отдела маркетинга. Проекты делаются потому, что ими должно быть удобно пользоваться.':
-    'No investors, no marketing department. The projects are made because they should be pleasant to use.',
+  'Arsound открыт полностью, у части модов RimWorld исходники тоже на GitHub: можно собрать самому, проверить код и предложить правку. Код ArWi закрыт.':
+    'Arsound is fully open source and some RimWorld mods have their source on GitHub too: you can build them yourself, read the code and suggest a fix. ArWi’s code is closed.',
+  'Один разработчик': 'One developer',
+  'Проекты делает один разработчик. Бесплатные он делает для сообщества, платные помогают ему продолжать работу.':
+    'One developer makes the projects. He makes the free ones for the community; the paid ones help him keep working.',
   'Связь': 'Contact',
-  'Новости и баги': 'News and bugs',
+  'Новости и обратная связь': 'News and feedback',
   'Обновления выходят в Telegram, код и вопросы — на GitHub. Пишите, что сломалось и чего не хватает.':
     'Updates come to Telegram, code and questions go to GitHub. Tell me what broke and what is missing.',
   'ArWi в Telegram': 'ArWi on Telegram',
@@ -435,6 +440,11 @@ const EN = {
   'Arsound — мод для SoundCloud на Android: без рекламы и подписок, скачивание треков, своя музыка, «Моя волна», плеер и темы. APK в Telegram, код на GitHub.':
     'Arsound is a mod for SoundCloud on Android: no ads or subscriptions, track downloads, your own music, “My Wave”, a player and themes. APK on Telegram, code on GitHub.',
   'без рекламы': 'without ads',
+  'Android · SoundCloud без рекламы': 'Android · SoundCloud without ads',
+  'ни баннеров, ни аудио': 'no banners, no audio',
+  'скачанное играет без сети': 'downloads play without the network',
+  'файлы с телефона': 'files from the phone',
+  'на GitHub': 'on GitHub',
   'Мод для SoundCloud на Android: ни рекламы, ни предложений подписки. Скачивайте треки, слушайте без интернета, добавляйте свою музыку и включайте «Мою волну».':
     'A mod for SoundCloud on Android: no ads, no subscription prompts. Download tracks, listen offline, add your own music and turn on “My Wave”.',
   'Скачать APK': 'Download the APK',
@@ -463,10 +473,10 @@ const EN = {
   'Бесконечная подборка по вкусу из SoundCloud, Last.fm и Deezer. Учится на лайках и дослушанных треках, не повторяет перезаливы.':
     'An endless mix tuned to your taste from SoundCloud, Last.fm and Deezer. It learns from likes and finished tracks and skips re-uploads.',
   'Звук под себя': 'Sound your way',
-  '21 пресет эквалайзера, преамп, slowed и sped up, реверб, бас, плавные переходы, таймер сна и текст песни.':
-    '21 equaliser presets, preamp, slowed and sped up, reverb, bass, smooth transitions, a sleep timer and lyrics.',
+  'Пресеты эквалайзера, преамп, slowed и sped up, реверб, бас, плавные переходы, таймер сна и текст песни.':
+    'Equaliser presets, preamp, slowed and sped up, reverb, bass, smooth transitions, a sleep timer and lyrics.',
   'Оформление': 'Looks',
-  'Восемь тем': 'Eight themes',
+
   'Свои анимации, обои из Wallhaven и Wikimedia Commons, шрифт, иконка и карточки. Каждая тема меняет не только цвет.':
     'Its own animations, wallpapers from Wallhaven and Wikimedia Commons, font, icon and cards. Each theme changes more than colour.',
   'Офлайн': 'Offline',
@@ -474,9 +484,9 @@ const EN = {
   'Метро, самолёт, дача с плохим сигналом: музыка остаётся. Arsound хранит файлы на телефоне и открывает библиотеку из памяти, а не из сети.':
     'The metro, a plane, a country house with a weak signal: the music stays. Arsound keeps files on the phone and opens the library from memory, not the network.',
   'Плейлисты, лайки и обложки библиотеки открываются без интернета': 'Playlists, likes and library artwork open without the internet',
-  'Следующий трек загружается заранее — на Wi-Fi или в мобильной сети': 'The next track loads ahead of time — on Wi-Fi or mobile data',
-  'Оборванный трек плеер повторяет сам': 'The player retries a track that cut off by itself',
-  'Скачанное не удаляется, даже если SoundCloud убрал трек из каталога': 'Downloads stay even if SoundCloud removes the track from the catalogue',
+  'Следующий трек загружается заранее: даже при плохом соединении вы не заметите разницы': 'The next track loads ahead of time: even on a weak connection you will not notice the difference',
+  'Скачанное играет и при глушении или блокировке интернета': 'Downloads keep playing when the internet is throttled or blocked',
+  'Скачанное не удаляется, даже если трек удалён с сервиса': 'Downloads stay even if the track is removed from the service',
   'Без сети': 'No network',
   'скачанные треки и своя музыка играют из файла': 'downloaded tracks and your own music play from a file',
   'Без рекламы': 'No ads',
@@ -498,11 +508,11 @@ const EN = {
   'загрузчики': 'downloaders',
   '. В «Патчах» добавьте ссылку': '. In “Patches”, add the link',
   'Пропатчите SoundCloud': 'Patch SoundCloud',
-  'В Manager откройте «Приложения» → SoundCloud → «Патч». Он сам скачает нужную версию 2026.12.03, пропатчит и предложит установить.':
-    'In Manager open “Apps” → SoundCloud → “Patch”. It downloads version 2026.12.03, patches it and offers to install.',
+  'В Manager откройте «Приложения» → SoundCloud → «Патч». Он сам скачает нужную версию SoundCloud, пропатчит и предложит установить.':
+    'In Manager open “Apps” → SoundCloud → “Patch”. It downloads the right SoundCloud version, patches it and offers to install.',
   'Нужен 64-битный телефон.': 'You need a 64-bit phone.',
-  'В SoundCloud 2026.12.03 библиотеки только под arm64-v8a и x86_64. По умолчанию нужен Android 12L (API 32); на более старую систему можно поставить экспериментальным патчем. Оригинальный SoundCloud удалять не нужно: Arsound встаёт отдельным приложением.':
-    'SoundCloud 2026.12.03 ships libraries for arm64-v8a and x86_64 only. Android 12L (API 32) is required by default; an older system can be had with the experimental patch. You do not need to remove the original SoundCloud: Arsound installs as a separate app.',
+  'SoundCloud выходит только с 64-битными библиотеками. Если ваша версия Android старее поддерживаемой, есть экспериментальный патч. Оригинальный SoundCloud удалять не нужно: Arsound встаёт отдельным приложением.':
+    'SoundCloud ships 64-bit libraries only. If your Android version is older than the supported one, there is an experimental patch. You do not need to remove the original SoundCloud: Arsound installs as a separate app.',
   'Подробная инструкция в последнем релизе': 'Detailed instructions in the latest release',
   'Вопросы': 'Questions',
   'Коротко о частом': 'Quick answers',
@@ -520,21 +530,24 @@ const EN = {
     'No. The ready-made APK installs from the phone, and ReVanced Manager builds the patches right on it. A computer is only needed to build from source.',
   'Где взять': 'Where to get it',
   'Скачать Arsound': 'Download Arsound',
-  'APK каждой версии — в Telegram. Код, патчи и релизы — на GitHub. Ошибки и идеи — в бот.':
-    'The APK for every version is on Telegram. Code, patches and releases are on GitHub. Bugs and ideas go to the bot.',
+  'APK каждой версии — в Telegram. Код, патчи и релизы — на GitHub. Ошибки и идеи присылайте в бот.':
+    'The APK for every version is on Telegram. Code, patches and releases are on GitHub. Send bugs and ideas to the bot.',
   'Неофициальный мод SoundCloud для Android. Не связан с SoundCloud и ReVanced. Бесплатно и с открытым кодом.':
     'An unofficial SoundCloud mod for Android. Not affiliated with SoundCloud or ReVanced. Free and open source.',
 
   // ===== RimWorld =====
   'Моды для RimWorld — ArPerfidy и небольшие моды': 'RimWorld mods — ArPerfidy and small mods',
-  'Моды для RimWorld 1.6 и 1.7: ArPerfidy из четырёх частей, Speed Please, Implant Salvage, Item Reroll, Mod Folders, Odyssey Russian Fix и старые небольшие моды. Бесплатно в Steam Workshop.':
-    'RimWorld 1.6 and 1.7 mods: the four-part ArPerfidy, Speed Please, Implant Salvage, Item Reroll, Mod Folders, Odyssey Russian Fix and the older small mods. Free on Steam Workshop.',
+  'Моды для RimWorld: семейство ArPerfidy, Speed Please, Implant Salvage, Item Reroll, Mod Folders, Odyssey Russian Fix и старые небольшие моды. Бесплатно в Steam Workshop.':
+    'RimWorld mods: the ArPerfidy family, Speed Please, Implant Salvage, Item Reroll, Mod Folders, Odyssey Russian Fix and the older small mods. Free on Steam Workshop.',
   'Рассказчица Belial, шпионы, живые поселения и умные бои. Плюс моды, которые убирают раздражающее. Бесплатно, на русском и английском.':
     'The storyteller Belial, spies, living settlements and smart combat. Plus mods that remove the annoying bits. Free, in Russian and English.',
-  'RimWorld 1.6 и 1.7 · Steam Workshop': 'RimWorld 1.6 and 1.7 · Steam Workshop',
+  'RimWorld · Steam Workshop': 'RimWorld · Steam Workshop',
+  'семейство модов': 'mod family',
+  'где скачать': 'where to get them',
+  'все моды': 'every mod',
   'Моды для': 'Mods for',
-  'ArPerfidy — одна игра из четырёх частей: рассказчица со своим адом, шпионы, живые поселения и умные бои. Рядом — небольшие моды, которые убирают раздражающее.':
-    'ArPerfidy is one game in four parts: a storyteller with her own hell, spies, living settlements and smart combat. Next to it — small mods that remove the annoying bits.',
+  'ArPerfidy — одна большая игра из нескольких частей: рассказчица со своим адом, шпионы, живые поселения и умные бои. Рядом — небольшие моды, которые убирают раздражающее.':
+    'ArPerfidy is one big game in several parts: a storyteller with her own hell, spies, living settlements and smart combat. Next to it — small mods that remove the annoying bits.',
   'Коллекция ArPerfidy': 'ArPerfidy collection',
   'Все моды': 'All mods',
   'части ArPerfidy': 'ArPerfidy parts',
@@ -544,9 +557,9 @@ const EN = {
   'шпионы и допросы': 'spies and interrogations',
   'живые поселения': 'living settlements',
   'умные бои': 'smart combat',
-  '4 части · 1 игра': '4 parts · 1 game',
-  'Одна игра из четырёх частей': 'One game in four parts',
-  'Каждая часть работает и сама по себе, но вместе они задуманы как одно целое. Settlements и Minds идут при любом рассказчике; Spies и своя работа Belial — пока рассказчица Belial. Проще всего поставить всё сразу коллекцией.':
+  'Одно семейство · одна игра': 'One family · one game',
+  'Одна игра из нескольких частей': 'One game in several parts',
+  'Каждая часть работает и сама по себе, но вместе они задуманы как одно целое. Settlements и Minds идут при любом рассказчике; Spies и собственная работа Belial требуют рассказчицу Belial. Проще всего поставить всё сразу коллекцией.':
     'Each part works on its own, but together they are meant as one whole. Settlements and Minds run under any storyteller; Spies and Belial’s own work need the storyteller Belial. The easiest way is to install everything at once from the collection.',
   'Рассказчица · нужен Harmony': 'Storyteller · needs Harmony',
   'Рассказчица со своим адом: три уровня жестокости, усиленные рейды, осады с миномётами, псайкеры и режим ответственности с честными сохранениями. Ничего не объявляет — просто делает угрозы умнее.':
@@ -574,7 +587,7 @@ const EN = {
   'Открыть коллекцию': 'Open the collection',
   'Небольшие моды': 'Small mods',
   'Убрать раздражающее': 'Remove the annoying bits',
-  'Пять модов для 1.6 и 1.7. Каждый можно ставить отдельно от ArPerfidy.': 'Five mods for 1.6 and 1.7. Each can be installed without ArPerfidy.',
+  'Небольшие моды. Каждый можно ставить отдельно от ArPerfidy.': 'Small mods. Each can be installed without ArPerfidy.',
   'Скорость · нужен Harmony': 'Speed · needs Harmony',
   'Разрешает скорость 2 и 3 во время опасности: нажмите кнопку скорости дважды, и игра пойдёт быстрее. Новая угроза снова ставит скорость на 1 — это защита от случайного ускорения боя.':
     'Allows speed 2 and 3 during danger: press the speed button twice and the game runs faster. A new threat sets speed back to 1 — a guard against speeding up a fight by accident.',
@@ -597,7 +610,7 @@ const EN = {
   'Steam и локальные моды': 'Steam and local mods',
   'Раньше': 'Earlier',
   'Старые небольшие моды': 'Older small mods',
-  'Пять модов, с которых всё началось. Они по-прежнему работают и обновлены под 1.6 и 1.7.': 'The five mods it all started with. They still work and are updated for 1.6 and 1.7.',
+  'Моды, с которых всё началось. Они по-прежнему работают и обновлены под актуальные версии RimWorld.': 'The mods it all started with. They still work and are updated for current RimWorld versions.',
   'Снимает предел метаболизма −5/+5 у генов Biotech. По желанию — голод за пределом и генпаки вне предела.':
     'Removes the −5/+5 metabolism limit on Biotech genes. Optionally, hunger beyond the limit and genepacks outside it.',
   'Ксеноген, который делает +7 гемогена в день из еды. Сангвофаг может не пить кровь и не носить пакеты.':
@@ -627,16 +640,59 @@ const EN = {
   'Ошибки и идеи': 'Bugs and ideas',
   'Моды бесплатные, на русском и английском. О проблеме или предложении напишите в Telegram-бот — он же поможет с установкой.':
     'The mods are free, in Russian and English. Report a problem or an idea to the Telegram bot — it can help with installation too.',
-  'Моды для RimWorld 1.6 и 1.7. Бесплатно, на русском и английском, с открытым кодом там, где он есть.':
-    'Mods for RimWorld 1.6 and 1.7. Free, in Russian and English, open source where it exists.',
+  'Моды для RimWorld. Бесплатно, на русском и английском, с открытым кодом там, где он есть.':
+    'Mods for RimWorld. Free, in Russian and English, open source where it exists.',
+
+  // ===== support =====
+  'Поддержать': 'Support',
+  'Бот': 'Bot',
+  'Поддержка': 'Support',
+  'проекты': 'projects',
+  'Заявки, вопросы и донаты принимает бот @ArapplicationsBot в Telegram.':
+    'The @ArapplicationsBot on Telegram takes requests, questions and donations.',
+  'Открыть бота': 'Open the bot',
+  'Как это работает': 'How it works',
+  'Заявки': 'Requests',
+  'ошибки и идеи': 'bugs and ideas',
+  'Донаты': 'Donations',
+  'поддержка проектов': 'supporting the projects',
+  'Ответ': 'Reply',
+  'в Telegram': 'on Telegram',
+  'Одна ссылка на всё': 'One link for everything',
+  'Заявка или донат — через бота': 'A request or a donation — through the bot',
+  'Бот собирает заявки по проектам, помогает с установкой и принимает добровольную поддержку.':
+    'The bot collects requests about the projects, helps with installation and accepts voluntary support.',
+  'Заявка': 'Request',
+  'Идея': 'Idea',
+  'Донат': 'Donation',
+  'Сообщить о проблеме': 'Report a problem',
+  'Опишите, что сломалось, и приложите подробности: бот передаст заявку разработчику.':
+    'Describe what broke and add the details: the bot passes the request to the developer.',
+  'Предложить идею': 'Suggest an idea',
+  'Напишите, чего не хватает или что стоит изменить, — предложения тоже принимаются через бота.':
+    'Write what is missing or what should change — suggestions go through the bot too.',
+  'Задонатить': 'Donate',
+  'Поддержать проекты деньгами можно там же, в боте. Это добровольно: бесплатные проекты остаются бесплатными.':
+    'You can also support the projects with money in the same bot. It is voluntary: the free projects stay free.',
+  'Открыть @ArapplicationsBot': 'Open @ArapplicationsBot',
+  'Ошибки, идеи и донаты — в одном месте. Для установки и вопросов бот тоже подходит.':
+    'Bugs, ideas and donations in one place. The bot also helps with installation and questions.',
+  'Перейти в бота': 'Go to the bot',
+  'Заявки и добровольные донаты на проекты Ar — через Telegram-бота.':
+    'Requests and voluntary donations for the Ar projects go through the Telegram bot.',
+  'Поддержать проекты Ar': 'Support the Ar projects',
+  'Поддержать проекты Ar: заявки, ошибки, идеи и донаты через Telegram-бот @ArapplicationsBot.':
+    'Support the Ar projects: requests, bugs, ideas and donations through the Telegram bot @ArapplicationsBot.',
+  'Заявки, вопросы и добровольные донаты в одном месте — в Telegram-боте @ArapplicationsBot.':
+    'Requests, questions and voluntary donations in one place — in the Telegram bot @ArapplicationsBot.',
 
   // social cards
-  'Свой бар, виджеты, 13 тем, живые обои. Нативное ядро без WebView. Соберите свой стол прямо на сайте.':
-    'Its own bar, widgets, 13 themes, live wallpapers. A native core with no WebView. Build your own desktop right on the site.',
+  'Свой бар, виджеты, темы, живые обои. Нативное ядро без WebView. Соберите свой стол прямо на сайте.':
+    'Its own bar, widgets, themes, live wallpapers. A native core with no WebView. Build your own desktop right on the site.',
   'Почему ArWi, а не аналоги, выход в Steam, ресурсы, кастомизация, стек технологий.':
     'Why ArWi and not the alternatives, the Steam release, resources, customisation, the tech stack.',
-  'Ни рекламы, ни Go: скачивание треков, офлайн-музыка, «Моя волна», эквалайзер и 8 тем. Нужен 64-битный Android 12L+.':
-    'No ads, no Go: track downloads, offline music, “My Wave”, an equaliser and 8 themes. A 64-bit Android 12L+ phone is required.',
+  'Ни рекламы, ни Go: скачивание треков, офлайн-музыка, «Моя волна» и эквалайзер. APK в Telegram, код на GitHub.':
+    'No ads, no Go: track downloads, offline music, “My Wave” and an equaliser. APK on Telegram, code on GitHub.',
 
   // nav labels and the demo clock
   'Ar — на главную': 'Ar — home',

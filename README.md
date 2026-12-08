@@ -6,13 +6,12 @@ Fonts and load without holding up the page).
 
 ## Pages
 
-- `index.html` — the hub. The reception asks two questions: what the visitor came for (Arsound, ArWi or RimWorld mods)
-  and what they need (download, features, install, demo, collection and so on), then opens the right page, channel or
-  Workshop page. The chosen project stays visible as context; "Choose another" or Escape starts over. Without
-  JavaScript the three project cards are ordinary links. Below the reception: the three projects as windows, the status
-  row, what the projects have in common, and contacts.
+- `index.html` — the hub. The hero has one step only: three project links that open the Arsound, ArWi or RimWorld page
+  directly, plus three honest facts (Arsound and the RimWorld mods are free, the source is open for Arsound and some
+  mods, ArWi is still in development). Below: the three projects as windows, the status row, what the projects have in
+  common, and contacts.
 - `arwi.html` — the ArWi home. Says plainly that ArWi is still in development: it cannot be downloaded yet, the release
-  is planned for winter on Steam, news comes out in the Telegram channel. The three "windows" open the demo, the
+  is planned on Steam, news comes out in the Telegram channel. The three "windows" open the demo, the
   articles and the Telegram channel. Then what ArWi is, features, lightness (50–80 MB of RAM on average with every
   module on: the bar, all widgets, all mini-folders and a static wallpaper; up to 200 MB with all of that plus live
   wallpapers), real footage of the themes, the theme gallery (each card opens the demo with that theme,
@@ -30,36 +29,40 @@ Fonts and load without holding up the page).
   first of all), `#resources` (resource use), `#platforms` (Windows 10 and 11), `#stack` (C++, own core, no Electron or
   WebView), `#who` (there is no "we": one solo developer).
 - `arsound.html` — Arsound: what it does (downloads, own music from the phone, "My Wave", effects, offline playback),
-  the offline band, three install steps and four answers. Version 1.3.6, 64-bit Android 12L and newer; the APK is
-  published in Telegram, the source and patches are on GitHub.
-- `rimworld.html` — RimWorld mods for 1.6 and 1.7: the four ArPerfidy parts (Belial, Spies, Settlements, Minds) with a
-  link to the collection, small mods (Speed Please, Odyssey Russian Fix, Implant Salvage, Item Reroll, Mod Folders),
-  older mods with GitHub links where the source exists, install steps and the Workshop profile. Newer mods live on the
-  Steam Workshop only.
+  the offline band, three install steps and four answers. The APK is published in Telegram, the source and patches are
+  on GitHub. Exact app and SoundCloud versions are deliberately not shown: the app README and the Telegram channel
+  carry them, so the site does not go stale.
+- `rimworld.html` — RimWorld mods: the ArPerfidy family (Belial, Spies, Settlements, Minds) with a link to the
+  collection, small mods (Speed Please, Odyssey Russian Fix, Implant Salvage, Item Reroll, Mod Folders), older mods
+  with GitHub links where the source exists, install steps and the Workshop profile. Newer mods live on the Steam
+  Workshop only. Game versions are left to the Workshop pages for the same reason.
+- `support.html` — support: one short page that sends people to the Telegram bot `@ArapplicationsBot` for requests,
+  bug reports, ideas and voluntary donations. It has no checkout, prices or forms of its own.
 
-There are no payment, public-offer, premium-access, privacy or terms pages, and there should not be: everything on the
-site is a description and a link to where the thing can be downloaded. Do not add a checkout, a price table or a
-"premium" section.
+The project pages end with an "Other projects" block that links the other two, and every footer repeats the project
+links, so the three projects stay one site.
+
+There are no checkout, public-offer, premium-access, privacy or terms pages, and there should not be: the site only
+describes the projects and links to where they can be downloaded. The support page is the one place for voluntary
+donations: it sends people to the Telegram bot and has no prices, checkout or forms of its own. Do not add a price table
+or a "premium" section.
 
 Every card on the site is an ArWi window (`.awin`: a title bar with a dot, the title and the window buttons, then the
 body), the same as the three cards on the hub. Every tile reacts to hover (accent border and glow, lit title bar, red
 close button, glowing number, slightly bigger icon); card text stays in place. Nothing tilts, and there is no light spot
 following the cursor (removed 20.11).
 
-The header is the same on all six pages: the Ar logo, Projects / ArWi / Arsound / RimWorld, EN / RU, GitHub (Workshop on
-the RimWorld page). Below 860 px the links fold into a burger menu; on project pages the text comes before the artwork.
+The header is the same on all seven pages: the Ar logo, Projects / ArWi / Arsound / RimWorld / Support, EN / RU, GitHub
+(Workshop on the RimWorld page, the bot on the support page). Below 860 px the links fold into a burger menu; on project pages the text comes before the artwork.
 Page-to-page navigation uses cross-document View Transitions where the browser supports them.
 
 ## Scripts
 
 - `js/themes.js` — theme data, generated from ArWi `native-ui/data/theme-presets.json` (palettes, radii, shadows, bar
-  colours). The site still lists 13 themes; ArWi has more since (Туман, Хвоя, Кармин), so the articles say "more than
-  ten".
+  colours). The pages no longer state a theme count; the gallery just renders whatever is in this file.
 - `js/i18n.js` — English / Russian, see below.
-- `js/site.js` — effects shared by every page: nav, the mobile burger, reveal on scroll, the demo bar wave, the theme
-  gallery, the typed "theme as code" demo, the real footage, the hero clock.
-- `js/hub.js` — the two-step reception on `index.html`. The project and intent lists live at the top of the file; the
-  first intent is selected automatically, and external links open in a new tab.
+- `js/site.js` — effects shared by every page: nav, the mobile burger, reveal on scroll, pausing decorations off
+  screen, the demo bar wave, the theme gallery, the typed "theme as code" demo, the real footage, the hero clock.
 - `js/app.js` — the builder, `demo.html` only. `#t=<theme id>` puts that theme on the current build.
 - `js/articles.js` — topic switching on `articles.html`.
 
@@ -88,15 +91,15 @@ should skip `.lang-ru` bodies.
   `docs/private/promo-1112/assets/theme_cycle_all.mp4`, scaled to 1600x900). The widget panel was hidden in that take.
 - Motion curves are the ArWi ones: edge reveal `cubic-bezier(.2,1.45,.35,1)` with overshoot, conceal
   `cubic-bezier(.45,0,.25,1)`, popup slide `cubic-bezier(.16,.9,.3,1)`, hover colour 0.16 s.
-- Arsound facts come from the app's README (`Allvoid/arsound`): 1.3.6, target SoundCloud 2026.12.03, arm64-v8a and
-  x86_64, Android 12L by default, APK in `t.me/arsound_git`, patches at
-  `https://raw.githubusercontent.com/Allvoid/arsound/main/patches.json`.
+- Arsound facts come from the app's README (`Allvoid/arsound`): the APK is in `t.me/arsound_git`, patches at
+  `https://raw.githubusercontent.com/Allvoid/arsound/main/patches.json`. Version numbers, the SoundCloud target and
+  the minimum Android version stay in that README, not on the site.
 - RimWorld descriptions and links come from `C:\Ar\rimworld-mods\workshop\release.py`, the Workshop IDs from
   `workshop/ids.json`; the hub's collection link is `id=3840249909`. When a mod moves versions or gets a new ID, update
-  `rimworld.html` (and the intent list in `js/hub.js` if the download target changes).
+  `rimworld.html`.
 
 When ArWi gets a new theme or feature, update `js/themes.js` and the texts in the pages. After changing CSS or JS, bump
-the `?v=` number on the style and script links of all six pages so browsers fetch the new files.
+the `?v=` number on the style and script links of all seven pages so browsers fetch the new files.
 
 ## Keeping it smooth
 
@@ -105,16 +108,19 @@ Measured 20.11 in Chrome with software drawing and a 4x slower CPU (a weak lapto
 - No `backdrop-filter` blur outside the demo desktop. A blur under the fixed header was redrawn on every scroll frame
   and caused most of the stutter; the ArWi windows sit on a flat background, so their blur showed nothing anyway.
 - Animate `transform` and `opacity` only. `width` (meter bars, widget tracks) and `box-shadow` (the pulsing dot) made
-  the page recalculate or repaint on every frame.
+  the page recalculate or repaint on every frame. The hub equaliser and the phone wave are plain boxes moved on
+  `transform`, with long eased cycles instead of short alternating jumps.
 - No endless animation that keeps the page busy: the hero wallpaper is still, the splash plays once, the typed code
-  pauses off screen, the demo clock blinks its colon from the one-second tick and writes only changed values.
+  pauses off screen and the decorative loops (the equaliser, the phone wave, the floating badges) pause too while
+  scrolled out of view; the demo clock blinks its colon from the one-second tick and writes only changed values.
 - Small previews use `assets/wall/thumb`, never the 2560x1440 wallpapers.
-- The reception is a plain form in a window: no blocking overlay, no focus trap, no scroll lock. `[hidden]` really
-  hides an element; the chosen project card stays in place as context.
+- The hub is plain links in a window: no script, no blocking overlay, no focus trap, no scroll lock. Every project is
+  one click away, and the same links stay in the header of every page.
 
 ## Local preview
 
-Run `serve.cmd` and open http://127.0.0.1:8417 (needs Python).
+Run `serve.cmd`: it starts the local server and opens http://127.0.0.1:8417 (needs Python 3; if the port is already
+serving, it just opens the site).
 
 ## Publishing
 
