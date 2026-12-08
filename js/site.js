@@ -23,6 +23,20 @@ const nav = $('#nav');
 const onScroll = () => nav && nav.classList.toggle('scrolled', scrollY > 20);
 addEventListener('scroll', onScroll, { passive: true }); onScroll();
 
+// the burger menu on phones: a small dropdown under the header, closed by a link, Escape or a wider window
+(() => {
+  const burger = $('.nav-burger'), links = $('#navLinks');
+  if (!burger || !links) return;
+  const set = open => {
+    links.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', String(open));
+  };
+  burger.addEventListener('click', () => set(burger.getAttribute('aria-expanded') !== 'true'));
+  links.addEventListener('click', event => { if (event.target.closest('a')) set(false); });
+  addEventListener('keydown', event => { if (event.key === 'Escape') set(false); });
+  addEventListener('resize', () => { if (innerWidth > 860) set(false); }, { passive: true });
+})();
+
 // reveal on scroll
 const io = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } }), { threshold: .12, rootMargin: '0px 0px -40px 0px' });
 $$('.reveal, .engine').forEach(el => io.observe(el));
