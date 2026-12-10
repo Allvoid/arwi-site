@@ -156,8 +156,9 @@ serving, it just opens the site).
 
 GitHub Pages from the `main` branch, root folder.
 
-Since 10.12.2026 the real site lives on the owner's server, `https://arapplications.ru` (`201.58.188.115`); GitHub Pages
-will get redirect stubs instead (see the plan `C:\Ar\arapplications-plan-2026-12-10.md`).
+Since 10.12.2026 the real site lives on the owner's server, `https://arapplications.ru` (`201.58.188.115`); GitHub
+Pages serves redirect stubs instead from the `pages-stub` branch (see the plan
+`C:\Ar\arapplications-plan-2026-12-10.md`). `main` stays the source of the site.
 
 ## Deploy
 
