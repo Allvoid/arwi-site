@@ -17,7 +17,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@200;400;500;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@200;400;500;700&display=swap" rel="stylesheet"></noscript>
 <script>document.documentElement.classList.add("js");try{if(localStorage.getItem("arwi-lang")!=="ru")document.documentElement.classList.add("i18n-wait")}catch(e){document.documentElement.classList.add("i18n-wait")}setTimeout(function(){document.documentElement.classList.remove("i18n-wait")},2500)</script>
-<link rel="stylesheet" href="css/style.css?v=31">
+<link rel="stylesheet" href="css/style.css?v=34">
 </head>
 <body class="project-page">
 
@@ -41,22 +41,21 @@
 <main id="main">
 
 <!-- ============ HERO ============ -->
-<section class="hero project-hero">
+<section class="hero project-hero" data-pause-offscreen>
   <div class="hero-bg hub-bg" aria-hidden="true"></div>
   <div class="hero-inner">
     <div class="hero-text">
       <span class="pill reveal"><span class="dot"></span> RimWorld · Steam Workshop</span>
       <h1 class="reveal">Моды для <span class="grad">RimWorld</span></h1>
-      <p class="lead reveal">ArPerfidy — одна большая игра из нескольких частей: рассказчица со своим адом, шпионы, живые поселения и умные бои. Рядом — небольшие моды, которые убирают раздражающее.</p>
+      <p class="lead reveal">ArPerfidy — четыре мода, которые вместе меняют игру: рассказчица Belial, шпионы, живые поселения и более умные бои. Рядом лежат небольшие моды, которые убирают мелкие раздражающие вещи.</p>
       <div class="hero-cta reveal">
         <a class="btn btn-accent" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3840249909" target="_blank" rel="noopener">Коллекция ArPerfidy</a>
         <a class="btn btn-ghost" href="#mods">Все моды</a>
       </div>
       <ul class="hero-facts reveal">
-        <li><b>ArPerfidy</b><span>семейство модов</span></li>
-        <li><b>Steam Workshop</b><span>где скачать</span></li>
-        <li><b>RU + EN</b><span>языки</span></li>
+        <li><b>ArPerfidy</b><span>четыре мода вместе</span></li>
         <li><b>Бесплатно</b><span>все моды</span></li>
+        <li><b>RU + EN</b><span>оба языка</span></li>
       </ul>
     </div>
     <div class="hero-art reveal" aria-hidden="true">
@@ -67,19 +66,21 @@
           <div class="family-row"><i style="--c:#b48ead"></i><b>Spies</b><span>шпионы и допросы</span></div>
           <div class="family-row"><i style="--c:#a3be8c"></i><b>Settlements</b><span>живые поселения</span></div>
           <div class="family-row"><i style="--c:#88c0d0"></i><b>Minds</b><span>умные бои</span></div>
-          <div class="family-foot">Одно семейство · одна игра</div>
+          <div class="family-foot">Лучше всего работают вместе</div>
         </div>
       </div>
     </div>
   </div>
 </section>
 
+<nav class="subnav" aria-label="Разделы страницы"><div class="subnav-in"><a href="#perfidy">ArPerfidy</a><a href="#mods">Небольшие моды</a><a href="#older">Старые моды</a><a href="#install">Установка</a><a href="#contact">Связь</a></div></nav>
+
 <!-- ============ ARPERFIDY ============ -->
 <section class="section" id="perfidy">
   <div class="wrap">
     <p class="kicker reveal">ArPerfidy</p>
-    <h2 class="reveal">Одна игра из нескольких частей</h2>
-    <p class="sub reveal">Каждая часть работает и сама по себе, но вместе они задуманы как одно целое. Settlements и Minds идут при любом рассказчике; Spies и собственная работа Belial требуют рассказчицу Belial. Проще всего поставить всё сразу коллекцией.</p>
+    <h2 class="reveal">Четыре мода, которые работают вместе</h2>
+    <p class="sub reveal">Каждый мод работает и сам по себе, но задуманы они как одно целое. Settlements и Minds подходят к любому рассказчику, а Spies и сама Belial требуют рассказчицу Belial. Проще всего подписаться на всю коллекцию сразу.</p>
 
     <div class="mod-grid">
       <article class="awin mod-card reveal">
@@ -87,7 +88,7 @@
         <div class="awin-body">
           <p class="mod-kicker">Рассказчица · нужен Harmony</p>
           <h3>ArPerfidy: Belial</h3>
-          <p>Рассказчица со своим адом: три уровня жестокости, усиленные рейды, осады с миномётами, псайкеры и режим ответственности с честными сохранениями. Ничего не объявляет — просто делает угрозы умнее.</p>
+          <p>Рассказчица со своим адом: на выбор три уровня жестокости, рейды сильнее обычных, осады с миномётами, псайкеры и режим ответственности с честными сохранениями. Она ничего не объявляет — угрозы просто становятся умнее.</p>
           <div class="proj-facts"><span>Нужна всем частям</span></div>
           <div class="mod-links"><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3840224851" target="_blank" rel="noopener">Steam Workshop</a></div>
         </div>
@@ -98,7 +99,7 @@
         <div class="awin-body">
           <p class="mod-kicker">Шпионы · нужна Belial</p>
           <h3>ArPerfidy: Spies</h3>
-          <p>Среди новых поселенцев бывают не те, за кого себя выдают: отравленная еда, испорченные турели, ложные союзники и караваны, которые просят войти. Допрос заключённого с уверенностью 95% говорит, шпион ли он.</p>
+          <p>Новые поселенцы бывают не теми, за кого себя выдают: отравленная еда, испорченные турели, ложные союзники и караваны, которые просятся внутрь. Допрос пленника покажет с уверенностью 95%, шпион ли он.</p>
           <div class="proj-facts"><span>Ложные союзники</span><span>Допросы</span></div>
           <div class="mod-links"><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3840224866" target="_blank" rel="noopener">Steam Workshop</a></div>
         </div>
@@ -109,7 +110,7 @@
         <div class="awin-body">
           <p class="mod-kicker">Поселения · нужна Belial</p>
           <h3>ArPerfidy: Settlements</h3>
-          <p>Поселения других фракций становятся местами, где живут люди: склады с товаром торговца, кухни, казармы, турели и миномёты. Добыча настоящая — всё, что продавал торговец, лежит внутри.</p>
+          <p>Поселения других фракций оживают: появляются склады с товаром торговца, кухни, казармы, турели и миномёты. Добыча настоящая — всё, что торговец продавал, лежит внутри.</p>
           <div class="proj-facts"><span>Живые базы</span><span>Настоящая добыча</span></div>
           <div class="mod-links"><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3840224882" target="_blank" rel="noopener">Steam Workshop</a></div>
         </div>
@@ -120,7 +121,7 @@
         <div class="awin-body">
           <p class="mod-kicker">Бои · нужна Belial</p>
           <h3>ArPerfidy: Minds</h3>
-          <p>Рейдеры читают убойные зоны и обходят их или идут сквозь стену, стреляют с лучшей позиции и не бьют своих. Защитники поселений держат места за укрытиями и выходят только на осаду или внутрь базы.</p>
+          <p>Рейдеры замечают убойные зоны и обходят их или прорываются сквозь стену, стреляют с удобной позиции и не задевают своих. Защитники поселений держатся за укрытиями и выходят только на осаду или внутрь базы.</p>
           <div class="proj-facts"><span>Умные рейды</span><span>Любой рассказчик</span></div>
           <div class="mod-links"><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3840224898" target="_blank" rel="noopener">Steam Workshop</a></div>
         </div>
@@ -145,7 +146,7 @@
   <div class="wrap">
     <p class="kicker reveal">Небольшие моды</p>
     <h2 class="reveal">Убрать раздражающее</h2>
-    <p class="sub reveal">Небольшие моды. Каждый можно ставить отдельно от ArPerfidy.</p>
+    <p class="sub reveal">Каждый из этих модов ставится отдельно и не требует ArPerfidy.</p>
 
     <div class="mod-grid">
       <article class="awin mod-card reveal">
@@ -153,8 +154,8 @@
         <div class="awin-body">
           <p class="mod-kicker">Скорость · нужен Harmony</p>
           <h3>Ar: Speed Please</h3>
-          <p>Разрешает скорость 2 и 3 во время опасности: нажмите кнопку скорости дважды, и игра пойдёт быстрее. Новая угроза снова ставит скорость на 1 — это защита от случайного ускорения боя.</p>
-          <div class="proj-facts"><span>Не пишет в сохранение</span></div>
+          <p>Позволяет включить скорость 2 и 3, пока колонии что-то угрожает: нажмите кнопку скорости дважды, и игра ускорится. Каждая новая угроза снова сбрасывает скорость на 1, чтобы вы не ускорили бой случайно.</p>
+          <div class="proj-facts"><span>Можно выключить в любой момент</span></div>
           <div class="mod-links"><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3840224907" target="_blank" rel="noopener">Steam Workshop</a></div>
         </div>
       </article>
@@ -164,7 +165,7 @@
         <div class="awin-body">
           <p class="mod-kicker">Перевод · после Odyssey</p>
           <h3>Ar: Odyssey Russian Fix</h3>
-          <p>Чинит 13 строк официального русского перевода Odyssey, по которым игра придумывает имена. Имена Гильдии торговцев, гравикораблей и уникального оружия больше не ломаются в логе.</p>
+          <p>Исправляет 13 строк официального русского перевода Odyssey, из которых игра собирает имена. Имена Гильдии торговцев, гравикораблей и уникального оружия больше не ломаются в логе.</p>
           <div class="proj-facts"><span>Только русский</span><span>Без Harmony</span></div>
           <div class="mod-links"><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3840224918" target="_blank" rel="noopener">Steam Workshop</a></div>
         </div>
@@ -175,8 +176,8 @@
         <div class="awin-body">
           <p class="mod-kicker">Импланты · нужен Harmony</p>
           <h3>Ar: Implant Salvage</h3>
-          <p>Труп на разделочном столе отдаёт импланты и искусственные части, которые можно было бы извлечь операцией. Растворитель смерти становится предметом: его можно вынуть из живого человека и вживить другому.</p>
-          <div class="proj-facts"><span>Можно добавлять в игру</span></div>
+          <p>Если разделать труп на столе, из него достаются импланты и искусственные части — всё, что можно было бы извлечь операцией. Растворитель смерти становится обычным предметом: его можно вынуть из живого человека и вживить другому.</p>
+          <div class="proj-facts"><span>Разделка трупов</span><span>Растворитель смерти</span></div>
           <div class="mod-links"><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3841856914" target="_blank" rel="noopener">Steam Workshop</a></div>
         </div>
       </article>
@@ -186,8 +187,8 @@
         <div class="awin-body">
           <p class="mod-kicker">Предметы · режим разработчика</p>
           <h3>Ar: Item Reroll</h3>
-          <p>Кнопка «Переброс» заново бросает черты, имя, качество и материал вещи в тех же пределах, что и игра. Реликвия сохраняет всё, что задала её вера, — меняются только черты.</p>
-          <div class="proj-facts"><span>Без Harmony</span><span>Не пишет в сохранение</span></div>
+          <p>Кнопка «Переброс» заново определяет черты, имя, качество и материал вещи — в тех же пределах, что и сама игра. У реликвии остаётся всё, что задала её вера, меняются только черты.</p>
+          <div class="proj-facts"><span>Без Harmony</span><span>Можно выключить в любой момент</span></div>
           <div class="mod-links"><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3824069594" target="_blank" rel="noopener">Steam Workshop</a></div>
         </div>
       </article>
@@ -197,7 +198,7 @@
         <div class="awin-body">
           <p class="mod-kicker">Менеджер модов · нужен Harmony</p>
           <h3>Ar: Mod Folders</h3>
-          <p>Цветные папки прямо в менеджере модов: соберите набор под игру, включайте и выключайте его одной кнопкой, перетаскивайте моды и делитесь папками. Папки лежат в конфиге, а не в сохранениях.</p>
+          <p>Цветные папки прямо в менеджере модов. Соберите набор под нужную игру, включайте и выключайте его одной кнопкой, перетаскивайте моды и делитесь папками. Папки хранятся в конфиге, а не в сохранениях.</p>
           <div class="proj-facts"><span>Steam и локальные моды</span></div>
           <div class="mod-links"><a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3834289987" target="_blank" rel="noopener">Steam Workshop</a></div>
         </div>
@@ -271,19 +272,19 @@
       </li>
     </ol>
 
-    <p class="install-note reveal"><b>Можно добавлять в идущую игру:</b> Speed Please, Item Reroll и Implant Salvage ничего не пишут в сохранение. ArPerfidy и остальные лучше ставить в новую колонию или делать резервную копию сохранения.</p>
+    <p class="install-note reveal"><b>Про сохранения.</b> Speed Please, Item Reroll и Mod Folders можно включать и выключать в любой момент. ArPerfidy лучше ставить в новую колонию: убирать его из идущего сохранения небезопасно.</p>
     <p class="more-link reveal"><a href="https://steamcommunity.com/id/ardeveloper/myworkshopfiles/" target="_blank" rel="noopener">Все моды в профиле Steam Workshop</a></p>
   </div>
 </section>
 
 <!-- ============ CTA ============ -->
-<section class="section">
+<section class="section" id="contact">
   <div class="wrap">
     <div class="cta-band reveal">
       <div>
         <p class="kicker">Связь</p>
         <h2>Ошибки и идеи</h2>
-        <p>Моды бесплатные, на русском и английском. О проблеме или предложении напишите в Telegram-бот — он же поможет с установкой.</p>
+        <p>Моды бесплатные, на русском и английском. Если нашли ошибку или есть идея, напишите в Telegram-бот: он же поможет с установкой.</p>
       </div>
       <div class="cta-actions">
         <a class="btn btn-accent" href="https://t.me/ArapplicationsBot" target="_blank" rel="noopener">@ArapplicationsBot</a>
@@ -306,7 +307,7 @@
       </a>
       <a class="other-card reveal" href="arsound.html">
         <span class="other-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4M8 7v10M12 4v16M16 8v8M20 6v12"/></svg></span>
-        <span><b>Arsound</b><small>SoundCloud без рекламы на Android</small></span>
+        <span><b>Arsound</b><small>SoundCloud без рекламы на Android и ПК</small></span>
         <em>→</em>
       </a>
     </div>
@@ -319,12 +320,12 @@
   <div class="wrap foot">
     <a class="brand" href="index.html"><span class="logo-mark"></span><span>Ar</span></a>
     <p>Моды для RimWorld. Бесплатно, на русском и английском, с открытым кодом там, где он есть.</p>
-    <nav class="foot-links"><a href="index.html">Проекты</a><a href="arwi.html">ArWi</a><a href="arsound.html">Arsound</a></nav>
+    <nav class="foot-links" aria-label="Разделы сайта"><a href="index.html">Проекты</a><a href="arwi.html">ArWi</a><a href="arsound.html">Arsound</a><a href="support.html">Поддержать</a></nav>
     <a href="https://steamcommunity.com/id/ardeveloper/myworkshopfiles/" target="_blank" rel="noopener">Steam Workshop</a>
   </div>
 </footer>
 
-<script src="js/i18n.js?v=31"></script>
-<script src="js/site.js?v=30"></script>
+<script src="js/i18n.js?v=34"></script>
+<script src="js/site.js?v=34"></script>
 </body>
 </html>

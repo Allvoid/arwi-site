@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Ar — ArWi, Arsound и моды RimWorld</title>
-<meta name="description" content="Три проекта одного автора: ArWi — рабочий стол Windows, Arsound — SoundCloud без рекламы на Android, моды для RimWorld. Arsound и моды бесплатны, ArWi выйдет в Steam.">
+<meta name="description" content="Три проекта одного автора: ArWi — рабочий стол Windows, Arsound — SoundCloud без рекламы на Android и ПК, моды для RimWorld. Arsound и моды бесплатны, ArWi выйдет в Steam.">
 <meta property="og:title" content="Ar — ArWi, Arsound и моды RimWorld">
-<meta property="og:description" content="ArWi, Arsound и моды RimWorld на одном сайте. Нажмите на проект — откроется его страница.">
+<meta property="og:description" content="ArWi для Windows, Arsound для Android и ПК, а ещё моды для RimWorld. Выберите проект и откройте его страницу.">
 <meta property="og:image" content="assets/og.jpg">
 <meta name="theme-color" content="#1b1f27">
 <!-- the page is dark by design: keep browsers and dark-mode extensions from inverting the light themes in the builder -->
@@ -18,7 +18,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@200;400;500;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@200;400;500;700&display=swap" rel="stylesheet"></noscript>
 <script>document.documentElement.classList.add("js");try{if(localStorage.getItem("arwi-lang")!=="ru")document.documentElement.classList.add("i18n-wait")}catch(e){document.documentElement.classList.add("i18n-wait")}setTimeout(function(){document.documentElement.classList.remove("i18n-wait")},2500)</script>
-<link rel="stylesheet" href="css/style.css?v=31">
+<link rel="stylesheet" href="css/style.css?v=34">
 </head>
 <body class="hub-page">
 
@@ -42,45 +42,45 @@
 <main id="main">
 
 <!-- ============ HERO ============ -->
-<section class="hero hub-hero">
+<section class="hero hub-hero" data-pause-offscreen>
   <div class="hero-bg hub-bg" aria-hidden="true"></div>
   <div class="hub-inner">
     <div class="hub-copy">
       <span class="pill reveal"><span class="dot"></span> Три проекта · один автор</span>
       <h1 class="reveal">Выберите <span class="grad">проект</span></h1>
-      <p class="lead reveal">ArWi для Windows, Arsound для Android и моды для RimWorld живут на одном сайте. Нажмите на нужный проект — и откроется его страница.</p>
+      <p class="lead reveal">На сайте три проекта: ArWi — рабочий стол Windows по вашему вкусу, Arsound — SoundCloud без рекламы для Android и ПК, а ещё моды для RimWorld. Выбирайте любой.</p>
       <ul class="hub-points reveal">
-        <li><b>Бесплатно</b><span>Arsound и моды RimWorld</span></li>
-        <li><b>Открытый код</b><span>Arsound и часть модов</span></li>
-        <li><b>В разработке</b><span>ArWi · выход в Steam</span></li>
+        <li><b>Без рекламы</b><span>ни в одном проекте</span></li>
+        <li><b>Один автор</b><span>без студии и команды</span></li>
+        <li><b>Можно написать автору</b><span>ошибки и идеи — в Telegram</span></li>
       </ul>
     </div>
 
     <div class="awin recv reveal" id="recv">
       <div class="awin-head"><span class="logo-mark"></span><span class="awin-title">Проекты</span><i></i><i></i><i></i></div>
       <div class="awin-body">
-        <p class="recv-q">Открыть проект</p>
+        <p class="recv-q">Что вас интересует?</p>
         <nav class="recv-projects" id="recvProjects" aria-label="Проекты">
           <a class="recv-proj" href="arsound.html">
             <span class="rp-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4M8 7v10M12 4v16M16 8v8M20 6v12"/></svg></span>
             <b>Arsound</b>
-            <small>SoundCloud без рекламы: скачивание, своя музыка, «Моя волна».</small>
-            <em>Android</em>
+            <small>SoundCloud без рекламы, со скачиванием и поиском в YouTube Music.</small>
+            <em>Android и ПК</em>
           </a>
           <a class="recv-proj" href="arwi.html">
             <span class="rp-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4M7 9h3M7 12h6"/></svg></span>
             <b>ArWi</b>
-            <small>Свой бар, виджеты, темы и живые обои вместо панели задач.</small>
+            <small>Рабочий стол Windows под себя: бар вместо панели задач, виджеты, темы, живые обои.</small>
             <em>Windows</em>
           </a>
           <a class="recv-proj" href="rimworld.html">
             <span class="rp-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6.5"/><path d="M3.5 14.5c4.5 2.4 12 1.2 17-3.2M8.7 3.8c2.6 4.4 2.6 12 0 16.4"/></svg></span>
             <b>Моды RimWorld</b>
-            <small>Небольшие моды и большое семейство ArPerfidy.</small>
+            <small>Небольшие моды и большой ArPerfidy из четырёх частей.</small>
             <em>Steam</em>
           </a>
         </nav>
-        <p class="recv-skip"><a href="#projects">Или посмотрите все проекты ниже</a></p>
+        <p class="recv-skip"><a href="#projects">Или пролистайте вниз: там всё подробнее</a></p>
       </div>
     </div>
   </div>
@@ -90,8 +90,8 @@
 <section class="section" id="projects">
   <div class="wrap">
     <p class="kicker reveal">Проекты</p>
-    <h2 class="reveal">Три проекта, один автор</h2>
-    <p class="sub reveal">Разные вещи для разных мест: телефон, рабочий стол Windows и колония на краю галактики. Общее у них одно — сделаны без рекламы и навязывания.</p>
+    <h2 class="reveal">Что здесь есть</h2>
+    <p class="sub reveal">Плеер для телефона и компьютера, оформление рабочего стола и моды для RimWorld. Объединяет их одно: в них нет рекламы и назойливых предложений.</p>
 
     <div class="proj-grid">
       <a class="awin awin-card proj-card reveal" href="arsound.html">
@@ -101,10 +101,10 @@
             <div class="pa-wave" data-pause-offscreen><i></i><i></i><i></i><i></i><i></i><i></i></div>
             <span class="pa-ring"></span>
           </div>
-          <span class="tag">Android · бесплатно</span>
+          <span class="tag">Android и ПК · бесплатно</span>
           <h3>Музыка без рекламы</h3>
-          <p>Мод для SoundCloud: скачивание треков, своя музыка с телефона, «Моя волна» и плеер с эффектами. Скачанное играет без интернета.</p>
-          <div class="proj-facts"><span>APK в Telegram</span><span>Открытый код</span></div>
+          <p>Мод для приложения SoundCloud. Убирает рекламу, скачивает треки, проигрывает музыку с устройства, включает «Мою волну» и ищет в YouTube Music то, чего нет в SoundCloud. Скачанное слушается без интернета.</p>
+          <div class="proj-facts"><span>Сборки в Telegram</span><span>Открытый код</span></div>
           <span class="awin-open">Открыть Arsound</span>
         </div>
       </a>
@@ -117,7 +117,7 @@
           </div>
           <span class="tag">Windows 10 и 11 · в разработке</span>
           <h3>Свой рабочий стол</h3>
-          <p>Бар вместо панели задач, панели виджетов, темы, живые обои и мини-папки. Нативное ядро на C++ без браузера внутри — и почти без нагрузки.</p>
+          <p>Приложение для Windows 10 и 11: вместо панели задач свой бар, плюс панели виджетов, темы, живые обои и мини-папки. Написано на C++ без браузера внутри, поэтому почти не нагружает компьютер.</p>
           <div class="proj-facts"><span>Демо в браузере</span><span>Темы и виджеты</span></div>
           <span class="awin-open">Открыть ArWi</span>
         </div>
@@ -133,8 +133,8 @@
             <div class="pa-row"><i style="--c:#88c0d0"></i><span>Ar: Implant Salvage</span></div>
           </div>
           <span class="tag">RimWorld · бесплатно</span>
-          <h3>Моды для колонии</h3>
-          <p>Небольшие моды, которые убирают раздражающее, и ArPerfidy — большая история с рассказчицей, шпионами и живыми поселениями.</p>
+          <h3>Моды для RimWorld</h3>
+          <p>Одни моды добавляют мелкие улучшения для комфортной игры, другие — новый контент. Самый большой из них — ArPerfidy: рассказчица, шпионы, живые поселения и умные бои.</p>
           <div class="proj-facts"><span>Steam Workshop</span><span>Harmony</span></div>
           <span class="awin-open">Открыть моды</span>
         </div>
@@ -143,7 +143,7 @@
 
     <div class="status-row reveal">
       <div class="status-cell"><b>ArWi</b><span>Windows · Steam</span></div>
-      <div class="status-cell"><b>Arsound</b><span>Android · Telegram и GitHub</span></div>
+      <div class="status-cell"><b>Arsound</b><span>Android и ПК · Telegram и GitHub</span></div>
       <div class="status-cell"><b>RimWorld</b><span>Моды · Steam Workshop</span></div>
     </div>
   </div>
@@ -153,16 +153,16 @@
 <section class="section section-alt" id="about">
   <div class="wrap">
     <p class="kicker reveal">Общее</p>
-    <h2 class="reveal">Ничего лишнего</h2>
-    <p class="sub reveal">Здесь нет ничего, кроме описаний, возможностей и ссылок туда, где всё это можно получить.</p>
+    <h2 class="reveal">Что у проектов общего</h2>
+    <p class="sub reveal">Платформы разные, а подход один.</p>
 
     <div class="awin-grid values">
       <article class="awin pillar reveal">
         <div class="awin-head"><span class="awin-dot" style="--c:var(--accent)"></span><span class="awin-title">Без рекламы</span><i></i><i></i><i></i></div>
         <div class="awin-body">
           <div class="pillar-ico"><svg viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 7 3 9H3c0-2 3-2 3-9"/><path d="M10 21a2 2 0 0 0 4 0"/><path d="m3 3 18 18"/></svg></div>
-          <h3>Ничего не мешает</h3>
-          <p>Ни баннеров, ни аудиорекламы, ни навязанных подписок. Arsound и моды RimWorld бесплатны; ArWi выйдет в Steam.</p>
+          <h3>Ничего не отвлекает</h3>
+          <p>В проектах нет ни баннеров, ни рекламных вставок. Arsound и моды RimWorld бесплатны, а ArWi появится в Steam.</p>
         </div>
       </article>
       <article class="awin pillar reveal">
@@ -170,15 +170,15 @@
         <div class="awin-body">
           <div class="pillar-ico"><svg viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></div>
           <h3>Можно проверить</h3>
-          <p>Arsound открыт полностью, у части модов RimWorld исходники тоже на GitHub: можно собрать самому, проверить код и предложить правку. Код ArWi закрыт.</p>
+          <p>Код Arsound целиком лежит на GitHub, у части модов для RimWorld — тоже. Можно заглянуть внутрь, собрать самому или предложить правку. Код ArWi закрыт.</p>
         </div>
       </article>
       <article class="awin pillar reveal">
         <div class="awin-head"><span class="awin-dot" style="--c:var(--accent)"></span><span class="awin-title">Один автор</span><i></i><i></i><i></i></div>
         <div class="awin-body">
           <div class="pillar-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></div>
-          <h3>Один разработчик</h3>
-          <p>Проекты делает один разработчик. Бесплатные он делает для сообщества, платные помогают ему продолжать работу.</p>
+          <h3>Всё делает один человек</h3>
+          <p>За всеми проектами стоит один и тот же человек, без студии и команды. Бесплатные проекты делаются для сообщества, а платные помогают продолжать работу.</p>
         </div>
       </article>
     </div>
@@ -186,14 +186,15 @@
     <div class="cta-band reveal">
       <div>
         <p class="kicker">Связь</p>
-        <h2>Новости и обратная связь</h2>
-        <p>Обновления выходят в Telegram, код и вопросы — на GitHub. Пишите, что сломалось и чего не хватает.</p>
+        <h2>Новости и связь</h2>
+        <p>Новости выходят в Telegram, а у модов — в Steam Workshop. Код и вопросы — на GitHub. Если что-то сломалось или чего-то не хватает, напишите.</p>
       </div>
-      <div class="cta-actions">
-        <a class="btn btn-accent" href="https://t.me/ArWiApp" target="_blank" rel="noopener">ArWi в Telegram</a>
-        <a class="btn btn-ghost" href="https://t.me/arsound_git" target="_blank" rel="noopener">Arsound в Telegram</a>
-        <a class="btn btn-ghost" href="support.html">Поддержать</a>
-        <a class="btn btn-ghost" href="https://github.com/Allvoid" target="_blank" rel="noopener">GitHub</a>
+      <div class="cta-links">
+        <a class="cta-link" href="https://t.me/ArWiApp" target="_blank" rel="noopener"><span class="cl-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4M7 9h3M7 12h6"/></svg></span><span><b>ArWi</b><small>Telegram</small></span></a>
+        <a class="cta-link" href="https://t.me/arsound_git" target="_blank" rel="noopener"><span class="cl-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4M8 7v10M12 4v16M16 8v8M20 6v12"/></svg></span><span><b>Arsound</b><small>Telegram</small></span></a>
+        <a class="cta-link" href="https://steamcommunity.com/id/ardeveloper/myworkshopfiles/" target="_blank" rel="noopener"><span class="cl-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6.5"/><path d="M3.5 14.5c4.5 2.4 12 1.2 17-3.2M8.7 3.8c2.6 4.4 2.6 12 0 16.4"/></svg></span><span><b>RimWorld</b><small>Steam Workshop</small></span></a>
+        <a class="cta-link cl-half" href="https://github.com/Allvoid" target="_blank" rel="noopener"><span class="cl-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></span><span><b>GitHub</b><small>код и вопросы</small></span></a>
+        <a class="cta-link cl-half" href="support.html"><span class="cl-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-9.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 7 3.5C19 15.6 12 20 12 20Z"/></svg></span><span><b>Поддержать</b><small>ошибки, идеи, донаты</small></span></a>
       </div>
     </div>
   </div>
@@ -204,12 +205,12 @@
 <footer class="footer">
   <div class="wrap foot">
     <a class="brand" href="index.html"><span class="logo-mark"></span><span>Ar</span></a>
-    <p>Проекты одного автора: ArWi, Arsound и моды RimWorld. Сделано без студии.</p>
-    <nav class="foot-links"><a href="arwi.html">ArWi</a><a href="arsound.html">Arsound</a><a href="rimworld.html">RimWorld</a></nav>
+    <p>ArWi, Arsound и моды RimWorld. Все проекты делает один человек.</p>
+    <nav class="foot-links" aria-label="Проекты"><a href="arwi.html">ArWi</a><a href="arsound.html">Arsound</a><a href="rimworld.html">RimWorld</a><a href="support.html">Поддержать</a></nav>
   </div>
 </footer>
 
-<script src="js/i18n.js?v=31"></script>
-<script src="js/site.js?v=30"></script>
+<script src="js/i18n.js?v=34"></script>
+<script src="js/site.js?v=34"></script>
 </body>
 </html>

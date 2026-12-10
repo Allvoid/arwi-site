@@ -1,14 +1,14 @@
 # Ar site
 
-Hub for three projects by one author: ArWi (customisation of Windows 10/11), Arsound (a SoundCloud mod for Android)
+Hub for three projects by one author: ArWi (customisation of Windows 10/11), Arsound (a SoundCloud mod for Android and PC: Windows and Linux)
 and mods for RimWorld. Static files only, made for GitHub Pages: no build step, no dependencies (fonts come from Google
 Fonts and load without holding up the page).
 
 ## Pages
 
 - `index.html` — the hub. The hero has one step only: three project links that open the Arsound, ArWi or RimWorld page
-  directly, plus three honest facts (Arsound and the RimWorld mods are free, the source is open for Arsound and some
-  mods, ArWi is still in development). Below: the three projects as windows, the status row, what the projects have in
+  directly, plus three facts that hold for every project (no ads, one author, you can write to the author). The links
+  block at the bottom is five equal tiles (ArWi and Arsound Telegram, RimWorld Steam Workshop, GitHub, Support). Below: the three projects as windows, the status row, what the projects have in
   common, and contacts.
 - `arwi.html` — the ArWi home. Says plainly that ArWi is still in development: it cannot be downloaded yet, the release
   is planned on Steam, news comes out in the Telegram channel. The three "windows" open the demo, the
@@ -28,16 +28,20 @@ Fonts and load without holding up the page).
   main one), `#steam` (the Steam release), `#paid` (why ArWi is paid), `#custom` (what can be customised; ArWi is a core
   first of all), `#resources` (resource use), `#platforms` (Windows 10 and 11), `#stack` (C++, own core, no Electron or
   WebView), `#who` (there is no "we": one solo developer).
-- `arsound.html` — Arsound: what it does (downloads, own music from the phone, "My Wave", effects, offline playback),
-  the offline band, three install steps and four answers. The APK is published in Telegram, the source and patches are
+- `arsound.html` — Arsound: what it does (downloads, own music from the device, "My Wave", effects, offline playback),
+  the offline band (short text and four icon tiles), three install steps plus a note on the PC version, and four answers
+  that open and close with a height animation (`site.js`, Web Animations; the chevron follows the state). A small floating section strip (Features / Offline / Install /
+  Questions / Download) appears under the header once the hero is scrolled away and marks the section being read. The
+  feature grid ends with a wide card about the YouTube Music search (Arsound's own search switch). The Android APK and the Windows/Linux builds are published in Telegram (`t.me/arsound_git`, one channel for both), the source and patches are
   on GitHub. Exact app and SoundCloud versions are deliberately not shown: the app README and the Telegram channel
   carry them, so the site does not go stale.
-- `rimworld.html` — RimWorld mods: the ArPerfidy family (Belial, Spies, Settlements, Minds) with a link to the
+- `rimworld.html` — RimWorld mods (with the same floating section strip): the ArPerfidy family (Belial, Spies, Settlements, Minds) with a link to the
   collection, small mods (Speed Please, Odyssey Russian Fix, Implant Salvage, Item Reroll, Mod Folders), older mods
   with GitHub links where the source exists, install steps and the Workshop profile. Newer mods live on the Steam
   Workshop only. Game versions are left to the Workshop pages for the same reason.
 - `support.html` — support: one short page that sends people to the Telegram bot `@ArapplicationsBot` for requests,
-  bug reports, ideas and voluntary donations. It has no checkout, prices or forms of its own.
+  bug reports, ideas and voluntary donations. It has no checkout, prices or forms of its own. It ends with the three
+  projects as cards, so it is not a dead end.
 
 The project pages end with an "Other projects" block that links the other two, and every footer repeats the project
 links, so the three projects stay one site.
@@ -53,16 +57,19 @@ close button, glowing number, slightly bigger icon); card text stays in place. N
 following the cursor (removed 20.11).
 
 The header is the same on all seven pages: the Ar logo, Projects / ArWi / Arsound / RimWorld / Support, EN / RU, GitHub
-(Workshop on the RimWorld page, the bot on the support page). Below 860 px the links fold into a burger menu; on project pages the text comes before the artwork.
-Page-to-page navigation uses cross-document View Transitions where the browser supports them.
+(Workshop on the RimWorld page, the bot on the support page). Below 860 px the links fold into a burger menu: it slides in, closes by a tap outside, a link or Escape, and its label
+switches between "Open menu" and "Close menu". On project pages the text comes before the artwork. Footers carry the
+same links everywhere (Projects, ArWi, Arsound, RimWorld, Support).
+Page-to-page navigation uses cross-document View Transitions where the browser supports them: the header has its own
+transition group (`site-nav`), so it stays put while the page under it cross-fades.
 
 ## Scripts
 
 - `js/themes.js` — theme data, generated from ArWi `native-ui/data/theme-presets.json` (palettes, radii, shadows, bar
   colours). The pages no longer state a theme count; the gallery just renders whatever is in this file.
 - `js/i18n.js` — English / Russian, see below.
-- `js/site.js` — effects shared by every page: nav, the mobile burger, reveal on scroll, pausing decorations off
-  screen, the demo bar wave, the theme gallery, the typed "theme as code" demo, the real footage, the hero clock.
+- `js/site.js` — effects shared by every page: nav, the mobile burger, reveal on scroll, the section strip scroll-spy,
+  pausing decorations off screen, the demo bar wave, the theme gallery, the typed "theme as code" demo, the real footage, the hero clock.
 - `js/app.js` — the builder, `demo.html` only. `#t=<theme id>` puts that theme on the current build.
 - `js/articles.js` — topic switching on `articles.html`.
 
@@ -80,6 +87,14 @@ The articles are long, so each one is written twice instead: a `.lang-ru` block 
 the one that matches `html[lang]`. Only the topic titles in the left column go through the `EN` table; the checker
 should skip `.lang-ru` bodies.
 
+## Writing the text
+
+Plain spoken Russian, short sentences, concrete facts, no slogans ("Ничего лишнего", "Одна ссылка на всё") and no
+first person or gendered pronouns for the author ("один человек", "разработчик"). English is written as English, not
+translated word for word. Every Russian line needs an `EN` entry whose key is the exact new Russian text; the ArWi pages
+keep their own wording and are not part of this rewrite. To find what is missing, open a page in English and look for
+Cyrillic left on it (the `.lang-ru` article bodies are skipped).
+
 ## Where the data comes from
 
 - `assets/wall/*.webp` and `assets/live/*.mp4` are the built-in ArWi wallpapers (`native-ui/assets/wallpapers`).
@@ -91,7 +106,7 @@ should skip `.lang-ru` bodies.
   `docs/private/promo-1112/assets/theme_cycle_all.mp4`, scaled to 1600x900). The widget panel was hidden in that take.
 - Motion curves are the ArWi ones: edge reveal `cubic-bezier(.2,1.45,.35,1)` with overshoot, conceal
   `cubic-bezier(.45,0,.25,1)`, popup slide `cubic-bezier(.16,.9,.3,1)`, hover colour 0.16 s.
-- Arsound facts come from the app's README (`Allvoid/arsound`): the APK is in `t.me/arsound_git`, patches at
+- Arsound facts come from the app's README (`Allvoid/arsound`; the PC version is `Allvoid/arsound-releases`, same Telegram channel): the APK is in `t.me/arsound_git`, patches at
   `https://raw.githubusercontent.com/Allvoid/arsound/main/patches.json`. Version numbers, the SoundCloud target and
   the minimum Android version stay in that README, not on the site.
 - RimWorld descriptions and links come from `C:\Ar\rimworld-mods\workshop\release.py`, the Workshop IDs from
@@ -109,13 +124,28 @@ Measured 20.11 in Chrome with software drawing and a 4x slower CPU (a weak lapto
   and caused most of the stutter; the ArWi windows sit on a flat background, so their blur showed nothing anyway.
 - Animate `transform` and `opacity` only. `width` (meter bars, widget tracks) and `box-shadow` (the pulsing dot) made
   the page recalculate or repaint on every frame. The hub equaliser and the phone wave are plain boxes moved on
-  `transform`, with long eased cycles instead of short alternating jumps.
+  `transform`; every bar has its own period (1.2-1.9 s) and gets `will-change: transform` only while it is on screen, so it is
+  rasterised once at full size and scaled by the graphics card (slow, tiny movement of an unprepared layer looked jerky).
 - No endless animation that keeps the page busy: the hero wallpaper is still, the splash plays once, the typed code
   pauses off screen and the decorative loops (the equaliser, the phone wave, the floating badges) pause too while
   scrolled out of view; the demo clock blinks its colon from the one-second tick and writes only changed values.
 - Small previews use `assets/wall/thumb`, never the 2560x1440 wallpapers.
 - The hub is plain links in a window: no script, no blocking overlay, no focus trap, no scroll lock. Every project is
   one click away, and the same links stay in the header of every page.
+- Reveal on scroll (hub and project pages, 09.12): the `.reveal` rule has the same specificity as the card rules
+  (`.awin.feat` and the like) and used to replace them or be replaced by them, so cards either popped in with no
+  animation or hovered with a slow 0.8 s lift. The reveal rule now lists the reveal and the hover transitions together,
+  and `site.js` removes `.reveal` once a card has appeared, so a card goes back to its own transitions.
+- No permanent `will-change` on the decorative loops (the running animation gets its own layer by itself; idle layers
+  only cost memory on phones). The pulse ring of the status dot is a pseudo-element and pauses off screen with the rest
+  (`.anim-paused` covers `::before` / `::after`); the hero sections carry `data-pause-offscreen`.
+- The page does not fade in as a whole on load (the `body` transition is off on the hub and project pages); the page
+  transition and the per-block reveal are enough.
+- Touch: `:hover` shifts (`.recv-proj`, `.other-card`) are off on devices without hover, the language switch and the small
+  text links get bigger tap areas.
+- The polish block at the end of `css/style.css` is scoped to `.hub-page` / `.project-page`; the ArWi pages
+  (`arwi.html`, `demo.html`, `articles.html`) keep their own look. Only the header (menu, language switch) and the page
+  transition are shared on purpose.
 
 ## Local preview
 

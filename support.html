@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Поддержать проекты Ar</title>
-<meta name="description" content="Поддержать проекты Ar: заявки, ошибки, идеи и донаты через Telegram-бот @ArapplicationsBot.">
+<meta name="description" content="Поддержать проекты Ar: сообщить об ошибке, предложить идею или отправить донат можно через Telegram-бота @ArapplicationsBot.">
 <meta property="og:title" content="Поддержать проекты Ar">
-<meta property="og:description" content="Заявки, вопросы и добровольные донаты в одном месте — в Telegram-боте @ArapplicationsBot.">
+<meta property="og:description" content="Ошибки, идеи, вопросы и добровольные донаты — всё в одном Telegram-боте: @ArapplicationsBot.">
 <meta property="og:image" content="assets/og.jpg">
 <meta name="theme-color" content="#1b1f27">
 <meta name="color-scheme" content="dark">
@@ -17,7 +17,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@200;400;500;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@200;400;500;700&display=swap" rel="stylesheet"></noscript>
 <script>document.documentElement.classList.add("js");try{if(localStorage.getItem("arwi-lang")!=="ru")document.documentElement.classList.add("i18n-wait")}catch(e){document.documentElement.classList.add("i18n-wait")}setTimeout(function(){document.documentElement.classList.remove("i18n-wait")},2500)</script>
-<link rel="stylesheet" href="css/style.css?v=31">
+<link rel="stylesheet" href="css/style.css?v=34">
 </head>
 <body class="project-page">
 
@@ -41,13 +41,13 @@
 <main id="main">
 
 <!-- ============ HERO ============ -->
-<section class="hero project-hero">
+<section class="hero project-hero" data-pause-offscreen>
   <div class="hero-bg hub-bg" aria-hidden="true"></div>
   <div class="hero-inner">
     <div class="hero-text">
       <span class="pill reveal"><span class="dot"></span> Поддержка</span>
       <h1 class="reveal">Поддержать <span class="grad">проекты</span></h1>
-      <p class="lead reveal">Заявки, вопросы и донаты принимает бот @ArapplicationsBot в Telegram.</p>
+      <p class="lead reveal">Что-то сломалось, есть идея или хочется поддержать проекты деньгами — всё это делается через Telegram-бота @ArapplicationsBot.</p>
       <div class="hero-cta reveal">
         <a class="btn btn-accent" href="https://t.me/ArapplicationsBot" target="_blank" rel="noopener">Открыть бота</a>
         <a class="btn btn-ghost" href="#how">Как это работает</a>
@@ -60,7 +60,7 @@
           <div class="family-row"><i style="--c:#88c0d0"></i><b>Заявки</b><span>ошибки и идеи</span></div>
           <div class="family-row"><i style="--c:#a3be8c"></i><b>Донаты</b><span>поддержка проектов</span></div>
           <div class="family-row"><i style="--c:#b48ead"></i><b>Ответ</b><span>в Telegram</span></div>
-          <div class="family-foot">Одна ссылка на всё</div>
+          <div class="family-foot">Всё в одном чате</div>
         </div>
       </div>
     </div>
@@ -71,8 +71,8 @@
 <section class="section" id="how">
   <div class="wrap">
     <p class="kicker reveal">Как это работает</p>
-    <h2 class="reveal">Заявка или донат — через бота</h2>
-    <p class="sub reveal">Бот собирает заявки по проектам, помогает с установкой и принимает добровольную поддержку.</p>
+    <h2 class="reveal">Всё через одного бота</h2>
+    <p class="sub reveal">В бота можно написать о проблеме или идее, спросить про установку и, если хочется, поддержать проекты деньгами.</p>
 
     <div class="feature-grid">
       <article class="awin feat reveal">
@@ -80,7 +80,7 @@
         <div class="awin-body">
           <div class="feat-ico"><svg viewBox="0 0 24 24"><path d="M5 4h14v12H9l-4 4V4Z"/><path d="M8 8h8M8 11h5"/></svg></div>
           <h3>Сообщить о проблеме</h3>
-          <p>Опишите, что сломалось, и приложите подробности: бот передаст заявку разработчику.</p>
+          <p>Опишите, что пошло не так, и по возможности приложите подробности. Бот передаст сообщение разработчику.</p>
         </div>
       </article>
 
@@ -89,7 +89,7 @@
         <div class="awin-body">
           <div class="feat-ico"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.4 1 1.1 1 1.9V16h5v-.2c0-.8.4-1.5 1-1.9A6 6 0 0 0 12 3Z"/></svg></div>
           <h3>Предложить идею</h3>
-          <p>Напишите, чего не хватает или что стоит изменить, — предложения тоже принимаются через бота.</p>
+          <p>Напишите, чего не хватает или что стоит изменить: идеи тоже принимаются через бота.</p>
         </div>
       </article>
 
@@ -97,8 +97,8 @@
         <div class="awin-head"><span class="awin-dot" style="--c:#b48ead"></span><span class="awin-title">Донат</span><i></i><i></i><i></i></div>
         <div class="awin-body">
           <div class="feat-ico"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-9.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 7 3.5C19 15.6 12 20 12 20Z"/></svg></div>
-          <h3>Задонатить</h3>
-          <p>Поддержать проекты деньгами можно там же, в боте. Это добровольно: бесплатные проекты остаются бесплатными.</p>
+          <h3>Поддержать деньгами</h3>
+          <p>Это тоже делается в боте. Всё добровольно: бесплатные проекты остаются бесплатными, донатите вы или нет.</p>
         </div>
       </article>
     </div>
@@ -107,11 +107,35 @@
       <div>
         <p class="kicker">Связь</p>
         <h2>Открыть @ArapplicationsBot</h2>
-        <p>Ошибки, идеи и донаты — в одном месте. Для установки и вопросов бот тоже подходит.</p>
+        <p>Ошибки, идеи, донаты и вопросы про установку — всё в одном месте.</p>
       </div>
       <div class="cta-actions">
         <a class="btn btn-accent" href="https://t.me/ArapplicationsBot" target="_blank" rel="noopener">Перейти в бота</a>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ OTHER PROJECTS ============ -->
+<section class="section other-projects">
+  <div class="wrap">
+    <p class="kicker reveal">Проекты</p>
+    <div class="other-grid other-grid-3">
+      <a class="other-card reveal" href="arwi.html">
+        <span class="other-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4M7 9h3M7 12h6"/></svg></span>
+        <span><b>ArWi</b><small>Свой рабочий стол для Windows 10 и 11</small></span>
+        <em>→</em>
+      </a>
+      <a class="other-card reveal" href="arsound.html">
+        <span class="other-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4M8 7v10M12 4v16M16 8v8M20 6v12"/></svg></span>
+        <span><b>Arsound</b><small>SoundCloud без рекламы на Android и ПК</small></span>
+        <em>→</em>
+      </a>
+      <a class="other-card reveal" href="rimworld.html">
+        <span class="other-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6.5"/><path d="M3.5 14.5c4.5 2.4 12 1.2 17-3.2M8.7 3.8c2.6 4.4 2.6 12 0 16.4"/></svg></span>
+        <span><b>Моды RimWorld</b><small>ArPerfidy и небольшие моды</small></span>
+        <em>→</em>
+      </a>
     </div>
   </div>
 </section>
@@ -121,13 +145,13 @@
 <footer class="footer">
   <div class="wrap foot">
     <a class="brand" href="index.html"><span class="logo-mark"></span><span>Ar</span></a>
-    <p>Заявки и добровольные донаты на проекты Ar — через Telegram-бота.</p>
+    <p>Сообщения об ошибках, идеи и добровольные донаты — через Telegram-бота.</p>
     <nav class="foot-links"><a href="index.html">Проекты</a><a href="arwi.html">ArWi</a><a href="arsound.html">Arsound</a><a href="rimworld.html">RimWorld</a></nav>
     <a href="https://t.me/ArapplicationsBot" target="_blank" rel="noopener">@ArapplicationsBot</a>
   </div>
 </footer>
 
-<script src="js/i18n.js?v=31"></script>
-<script src="js/site.js?v=30"></script>
+<script src="js/i18n.js?v=34"></script>
+<script src="js/site.js?v=34"></script>
 </body>
 </html>

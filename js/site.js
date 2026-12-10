@@ -24,25 +24,94 @@ const nav = $('#nav');
 const onScroll = () => nav && nav.classList.toggle('scrolled', scrollY > 20);
 addEventListener('scroll', onScroll, { passive: true }); onScroll();
 
-// the burger menu on phones: a small dropdown under the header, closed by a link, Escape or a wider window
+// the burger menu on phones: a small dropdown under the header. It closes by a link, a tap outside, Escape (focus goes
+// back to the button) or a wider window, and its label says what the next tap does.
 (() => {
   const burger = $('.nav-burger'), links = $('#navLinks');
   if (!burger || !links) return;
+  const isOpen = () => burger.getAttribute('aria-expanded') === 'true';
+  const label = () => burger.setAttribute('aria-label', window.tr(isOpen() ? 'Закрыть меню' : 'Открыть меню'));
   const set = open => {
     links.classList.toggle('open', open);
     burger.setAttribute('aria-expanded', String(open));
+    label();
   };
-  burger.addEventListener('click', () => set(burger.getAttribute('aria-expanded') !== 'true'));
+  burger.addEventListener('click', () => set(!isOpen()));
   links.addEventListener('click', event => { if (event.target.closest('a')) set(false); });
-  addEventListener('keydown', event => { if (event.key === 'Escape') set(false); });
-  addEventListener('resize', () => { if (innerWidth > 860) set(false); }, { passive: true });
+  addEventListener('pointerdown', event => { if (isOpen() && !event.target.closest('#navLinks, .nav-burger')) set(false); }, { passive: true });
+  addEventListener('keydown', event => { if (event.key === 'Escape' && isOpen()) { set(false); burger.focus(); } });
+  addEventListener('resize', () => { if (innerWidth > 860 && isOpen()) set(false); }, { passive: true });
+  document.addEventListener('arwi:lang', label);
 })();
 
-// reveal on scroll; without IntersectionObserver everything is simply shown at once
+// reveal on scroll; without IntersectionObserver everything is simply shown at once.
+// On the hub and the project pages a card hands itself back to its own hover transitions once it has appeared
+// (the reveal rule used to override them: cards popped in with no animation and hovered with a slow 0.8 s lift).
+const settles = document.body.classList.contains('hub-page') || document.body.classList.contains('project-page');
+const settle = el => {
+  const delay = parseFloat(getComputedStyle(el).transitionDelay) || 0;
+  setTimeout(() => el.classList.remove('reveal', 'in'), (delay + .9) * 1000);
+};
+const show = el => { el.classList.add('in'); if (settles && el.classList.contains('reveal')) settle(el); };
 const io = 'IntersectionObserver' in window
-  ? new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } }), { threshold: .12, rootMargin: '0px 0px -40px 0px' })
+  ? new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { show(en.target); io.unobserve(en.target); } }), { threshold: .12, rootMargin: '0px 0px -40px 0px' })
   : null;
 $$('.reveal, .engine').forEach(el => io ? io.observe(el) : el.classList.add('in'));
+
+// the in-page section strip on the long pages: marks the section being read and keeps its chip in view
+(() => {
+  const strip = $('.subnav');
+  if (!strip || !('IntersectionObserver' in window)) return;
+  const chips = $$('a[href^="#"]', strip);
+  const sections = chips.map(a => $(a.getAttribute('href'))).filter(Boolean);
+  if (!sections.length) return;
+  const inner = $('.subnav-in', strip);
+  // the strip shows only once the hero is scrolled away
+  const hero = $('.hero');
+  if (hero) new IntersectionObserver(([en]) => strip.classList.toggle('show', !en.isIntersecting && en.boundingClientRect.bottom < 200), { rootMargin: '-160px 0px 0px 0px' }).observe(hero);
+  const mark = id => chips.forEach(a => {
+    const on = a.getAttribute('href') === '#' + id;
+    if (on) { a.setAttribute('aria-current', 'location'); } else a.removeAttribute('aria-current');
+    if (on && inner && inner.scrollWidth > inner.clientWidth) {
+      const target = a.offsetLeft - (inner.clientWidth - a.offsetWidth) / 2;
+      inner.scrollTo({ left: Math.max(0, target), behavior: reduceMotion ? 'auto' : 'smooth' });
+    }
+  });
+  // a section counts as current while it crosses the line just under the sticky bars
+  const spy = new IntersectionObserver(es => es.forEach(en => {
+    if (en.isIntersecting) mark(en.target.id);
+    else if (en.target === sections[0] && en.boundingClientRect.top > 0) mark('');   // scrolled back above the first section
+  }), { rootMargin: '-120px 0px -65% 0px' });
+  sections.forEach(s => spy.observe(s));
+})();
+
+// FAQ: an answer slides open and shut instead of snapping. <details> cannot animate its own height, so the click is
+// taken over: the height runs from the current value to the target, and `open` is dropped only after the closing run.
+(() => {
+  const items = $$('.faq details');
+  if (!items.length || reduceMotion || !('animate' in Element.prototype)) return;
+  items.forEach(d => {
+    const sum = $('summary', d), body = sum && sum.nextElementSibling;
+    if (!sum || !body) return;
+    sum.addEventListener('click', e => {
+      e.preventDefault();
+      const from = d.getBoundingClientRect().height;
+      if (d._run) d._run.cancel();
+      const opening = !d.open || d.classList.contains('is-closing');
+      d.classList.toggle('is-closing', !opening);
+      if (opening) d.open = true;
+      const to = opening ? d.getBoundingClientRect().height : sum.getBoundingClientRect().height + (d.offsetHeight - d.clientHeight);
+      if (Math.abs(to - from) < 1) { if (!opening) { d.open = false; d.classList.remove('is-closing'); } return; }
+      const run = d._run = d.animate({ height: [from + 'px', to + 'px'] }, { duration: opening ? 380 : 300, easing: 'cubic-bezier(.22, 1, .36, 1)' });
+      if (opening) body.animate({ opacity: [0, 1], transform: ['translateY(-6px)', 'none'] }, { duration: 320, delay: 60, easing: 'ease-out', fill: 'backwards' });
+      run.onfinish = () => {
+        if (d._run !== run) return;
+        d._run = null;
+        if (!opening) { d.open = false; d.classList.remove('is-closing'); }
+      };
+    });
+  });
+})();
 
 // endless decorations run only while they are on screen: off screen the browser stops painting them altogether
 (() => {

@@ -355,151 +355,67 @@ const EN = {
 
   // ===== hub (07.12) =====
   'Ar — ArWi, Arsound и моды RimWorld': 'Ar — ArWi, Arsound and RimWorld mods',
-  'Три проекта одного автора: ArWi — рабочий стол Windows, Arsound — SoundCloud без рекламы на Android, моды для RimWorld. Arsound и моды бесплатны, ArWi выйдет в Steam.':
-    'Three projects by one author: ArWi — a Windows desktop, Arsound — SoundCloud without ads on Android, RimWorld mods. Arsound and the mods are free; ArWi is coming to Steam.',
-  'ArWi, Arsound и моды RimWorld на одном сайте. Нажмите на проект — откроется его страница.':
-    'ArWi, Arsound and RimWorld mods on one site. Click a project and its page opens.',
   'К содержанию': 'Skip to content',
   'Проекты': 'Projects',
   'Три проекта · один автор': 'Three projects · one author',
   'Выберите': 'Choose a',
   'проект': 'project',
-  'ArWi для Windows, Arsound для Android и моды для RimWorld живут на одном сайте. Нажмите на нужный проект — и откроется его страница.':
-    'ArWi for Windows, Arsound for Android and RimWorld mods live on one site. Click the project you need and its page opens.',
   'Бесплатно': 'Free',
   'Arsound и моды RimWorld': 'Arsound and RimWorld mods',
   'Открытый код': 'Open source',
-  'Arsound и часть модов': 'Arsound and some of the mods',
   'В разработке': 'In development',
-  'ArWi · выход в Steam': 'ArWi · coming to Steam',
   'Один автор': 'One author',
   'без студии': 'no studio',
-  'Открыть проект': 'Open a project',
-  'Или посмотрите все проекты ниже': 'Or look at every project below',
   'Другие проекты': 'Other projects',
   'Свой рабочий стол для Windows 10 и 11': 'Your own desktop for Windows 10 and 11',
   'ArPerfidy и небольшие моды': 'ArPerfidy and small mods',
   'SoundCloud без рекламы на Android': 'SoundCloud without ads on Android',
-  'SoundCloud без рекламы: скачивание, своя музыка, «Моя волна».': 'SoundCloud without ads: downloads, your own music, “My Wave”.',
-  'Свой бар, виджеты, темы и живые обои вместо панели задач.': 'Your own bar, widgets, themes and live wallpapers instead of the taskbar.',
   'Моды RimWorld': 'RimWorld mods',
-  'Небольшие моды и большое семейство ArPerfidy.': 'Small mods and the big ArPerfidy family.',
-  'Следить за новостями': 'Follow the news',
-  'Три проекта, один автор': 'Three projects, one author',
-  'Разные вещи для разных мест: телефон, рабочий стол Windows и колония на краю галактики. Общее у них одно — сделаны без рекламы и навязывания.':
-    'Different things for different places: a phone, a Windows desktop and a colony at the edge of the galaxy. They share one thing — made without ads or pushing.',
-  'Android · бесплатно': 'Android · free',
   'Музыка без рекламы': 'Music without ads',
-  'Мод для SoundCloud: скачивание треков, своя музыка с телефона, «Моя волна» и плеер с эффектами. Скачанное играет без интернета.':
-    'A mod for SoundCloud: track downloads, your own music from the phone, “My Wave” and a player with effects. Downloads play without the internet.',
-  'APK в Telegram': 'APK on Telegram',
   'Открыть Arsound': 'Open Arsound',
   'Windows 10 и 11 · в разработке': 'Windows 10 and 11 · in development',
   'Свой рабочий стол': 'Your own desktop',
-  'Бар вместо панели задач, панели виджетов, темы, живые обои и мини-папки. Нативное ядро на C++ без браузера внутри — и почти без нагрузки.':
-    'A bar instead of the taskbar, widget panels, themes, live wallpapers and mini-folders. A native C++ core with no browser inside — and almost no load.',
   'Темы и виджеты': 'Themes and widgets',
   'Открыть ArWi': 'Open ArWi',
   'RimWorld · бесплатно': 'RimWorld · free',
   'Моды для колонии': 'Mods for the colony',
-  'Небольшие моды, которые убирают раздражающее, и ArPerfidy — большая история с рассказчицей, шпионами и живыми поселениями.':
-    'Small mods that remove the annoying bits, and ArPerfidy — a big story with a storyteller, spies and living settlements.',
   'Открыть моды': 'Open the mods',
   'Моды · Steam Workshop': 'Mods · Steam Workshop',
   'Windows · Steam': 'Windows · Steam',
-  'Android · Telegram и GitHub': 'Android · Telegram and GitHub',
   'Общее': 'Shared',
-  'Ничего лишнего': 'Nothing extra',
-  'Здесь нет ничего, кроме описаний, возможностей и ссылок туда, где всё это можно получить.':
-    'Nothing here but descriptions, features and links to where you can get it all.',
-  'Ничего не мешает': 'Nothing gets in the way',
-  'Ни баннеров, ни аудиорекламы, ни навязанных подписок. Arsound и моды RimWorld бесплатны; ArWi выйдет в Steam.':
-    'No banners, no audio ads, no pushed subscriptions. Arsound and the RimWorld mods are free; ArWi is coming to Steam.',
   'Можно проверить': 'You can check it',
-  'Arsound открыт полностью, у части модов RimWorld исходники тоже на GitHub: можно собрать самому, проверить код и предложить правку. Код ArWi закрыт.':
-    'Arsound is fully open source and some RimWorld mods have their source on GitHub too: you can build them yourself, read the code and suggest a fix. ArWi’s code is closed.',
-  'Один разработчик': 'One developer',
-  'Проекты делает один разработчик. Бесплатные он делает для сообщества, платные помогают ему продолжать работу.':
-    'One developer makes the projects. He makes the free ones for the community; the paid ones help him keep working.',
   'Связь': 'Contact',
-  'Новости и обратная связь': 'News and feedback',
-  'Обновления выходят в Telegram, код и вопросы — на GitHub. Пишите, что сломалось и чего не хватает.':
-    'Updates come to Telegram, code and questions go to GitHub. Tell me what broke and what is missing.',
   'ArWi в Telegram': 'ArWi on Telegram',
-  'Arsound в Telegram': 'Arsound on Telegram',
-  'Проекты одного автора: ArWi, Arsound и моды RimWorld. Сделано без студии.':
-    'Projects by one author: ArWi, Arsound and RimWorld mods. Made without a studio.',
-  'Что умеет': 'What it can do',
-  'Узнать о приложении': 'About the app',
-  'Когда выйдет': 'When it comes out',
-  'Скачать моды': 'Download the mods',
-  'Про ArPerfidy': 'About ArPerfidy',
 
   // ===== Arsound =====
   'Arsound — SoundCloud без рекламы на Android': 'Arsound — SoundCloud without ads on Android',
-  'Arsound — мод для SoundCloud на Android: без рекламы и подписок, скачивание треков, своя музыка, «Моя волна», плеер и темы. APK в Telegram, код на GitHub.':
-    'Arsound is a mod for SoundCloud on Android: no ads or subscriptions, track downloads, your own music, “My Wave”, a player and themes. APK on Telegram, code on GitHub.',
   'без рекламы': 'without ads',
-  'Android · SoundCloud без рекламы': 'Android · SoundCloud without ads',
-  'ни баннеров, ни аудио': 'no banners, no audio',
   'скачанное играет без сети': 'downloads play without the network',
-  'файлы с телефона': 'files from the phone',
   'на GitHub': 'on GitHub',
-  'Мод для SoundCloud на Android: ни рекламы, ни предложений подписки. Скачивайте треки, слушайте без интернета, добавляйте свою музыку и включайте «Мою волну».':
-    'A mod for SoundCloud on Android: no ads, no subscription prompts. Download tracks, listen offline, add your own music and turn on “My Wave”.',
-  'Скачать APK': 'Download the APK',
   'Исходный код': 'Source code',
   'версия': 'version',
   '64-битный телефон': '64-bit phone',
-  'система': 'system',
   'офлайн-треки': 'offline tracks',
   'Больше, чем «без рекламы»': 'More than “without ads”',
-  'Arsound — не отдельный плеер, а патчи к настоящему SoundCloud. Приложение, аккаунт, лайки и плейлисты остаются вашими; меняется то, что мешает.':
-    'Arsound is not a separate player but patches for the real SoundCloud. The app, your account, likes and playlists stay yours; what gets in the way is gone.',
   'Реклама': 'Ads',
-  'Без рекламы и Go': 'No ads and no Go',
-  'Ни аудиорекламы между треками, ни баннеров, ни экранов подписки. Вкладку Upgrade можно убрать совсем.':
-    'No audio ads between tracks, no banners, no subscription screens. The Upgrade tab can be removed entirely.',
   'Скачивание': 'Downloads',
-  'Треки навсегда': 'Tracks forever',
-  'Скачивайте треки и целые плейлисты в': 'Download tracks and whole playlists to',
   'Музыка/Arsound': 'Music/Arsound',
-  '. Скачанное играет из файла — без сети, трафика и ожидания.': '. Downloads play from a file — no network, traffic or waiting.',
   'Своя музыка': 'Your own music',
-  'Импорт файлов с телефона, папка-наблюдатель и перенос плейлистов из Яндекс Музыки, VK и YouTube Music.':
-    'Import files from the phone, watch a folder and move playlists over from Yandex Music, VK and YouTube Music.',
   'Моя волна': 'My Wave',
   '«Моя волна»': '“My Wave”',
-  'Бесконечная подборка по вкусу из SoundCloud, Last.fm и Deezer. Учится на лайках и дослушанных треках, не повторяет перезаливы.':
-    'An endless mix tuned to your taste from SoundCloud, Last.fm and Deezer. It learns from likes and finished tracks and skips re-uploads.',
   'Звук под себя': 'Sound your way',
-  'Пресеты эквалайзера, преамп, slowed и sped up, реверб, бас, плавные переходы, таймер сна и текст песни.':
-    'Equaliser presets, preamp, slowed and sped up, reverb, bass, smooth transitions, a sleep timer and lyrics.',
   'Оформление': 'Looks',
 
-  'Свои анимации, обои из Wallhaven и Wikimedia Commons, шрифт, иконка и карточки. Каждая тема меняет не только цвет.':
-    'Its own animations, wallpapers from Wallhaven and Wikimedia Commons, font, icon and cards. Each theme changes more than colour.',
   'Офлайн': 'Offline',
-  'Скачал — и не зависишь от сети': 'Downloaded — and free of the network',
-  'Метро, самолёт, дача с плохим сигналом: музыка остаётся. Arsound хранит файлы на телефоне и открывает библиотеку из памяти, а не из сети.':
-    'The metro, a plane, a country house with a weak signal: the music stays. Arsound keeps files on the phone and opens the library from memory, not the network.',
-  'Плейлисты, лайки и обложки библиотеки открываются без интернета': 'Playlists, likes and library artwork open without the internet',
-  'Следующий трек загружается заранее: даже при плохом соединении вы не заметите разницы': 'The next track loads ahead of time: even on a weak connection you will not notice the difference',
-  'Скачанное играет и при глушении или блокировке интернета': 'Downloads keep playing when the internet is throttled or blocked',
-  'Скачанное не удаляется, даже если трек удалён с сервиса': 'Downloads stay even if the track is removed from the service',
   'Без сети': 'No network',
   'скачанные треки и своя музыка играют из файла': 'downloaded tracks and your own music play from a file',
   'Без рекламы': 'No ads',
-  'ни аудио, ни баннеров, ни Go': 'no audio, no banners, no Go',
   'Без подписки': 'No subscription',
   'скачивание работает без Go и Go+': 'downloads work without Go and Go+',
   'Без потерь': 'No losses',
   'неудачная загрузка не считается скачанной': 'a failed download never counts as downloaded',
   'Установка': 'Installation',
   'Как установить': 'How to install',
-  'Проще всего — готовый APK из Telegram. Собрать самому можно прямо на телефоне, без компьютера.':
-    'The easiest way is the ready-made APK from Telegram. You can also build it on the phone itself, with no computer.',
-  'Скачайте APK': 'Download the APK',
   'Готовые сборки каждой версии лежат в Telegram-канале': 'Ready-made builds of every version are in the Telegram channel',
   '. Установите файл как обычное приложение.': '. Install the file like a normal app.',
   'Или соберите сами': 'Or build it yourself',
@@ -510,30 +426,16 @@ const EN = {
   'Пропатчите SoundCloud': 'Patch SoundCloud',
   'В Manager откройте «Приложения» → SoundCloud → «Патч». Он сам скачает нужную версию SoundCloud, пропатчит и предложит установить.':
     'In Manager open “Apps” → SoundCloud → “Patch”. It downloads the right SoundCloud version, patches it and offers to install.',
-  'Нужен 64-битный телефон.': 'You need a 64-bit phone.',
-  'SoundCloud выходит только с 64-битными библиотеками. Если ваша версия Android старее поддерживаемой, есть экспериментальный патч. Оригинальный SoundCloud удалять не нужно: Arsound встаёт отдельным приложением.':
-    'SoundCloud ships 64-bit libraries only. If your Android version is older than the supported one, there is an experimental patch. You do not need to remove the original SoundCloud: Arsound installs as a separate app.',
   'Подробная инструкция в последнем релизе': 'Detailed instructions in the latest release',
   'Вопросы': 'Questions',
   'Коротко о частом': 'Quick answers',
   '«Недоступно в вашей стране», хотя в оригинале трек играет': '“Not available in your country”, though the track plays in the original',
   'Откройте Настройки → Arsound → Обновления и данные → «Сбросить данные SoundCloud». Сброс займёт несколько секунд. Вход в аккаунт, настройки Arsound и импортированная музыка сохранятся.':
     'Open Settings → Arsound → Updates and data → “Reset SoundCloud data”. It takes a few seconds. Your account login, Arsound settings and imported music stay.',
-  'Android спрашивает, чем открыть ссылку SoundCloud': 'Android asks what should open a SoundCloud link',
-  'Выберите Arsound. Если он не появляется в списке, включите «Открывать ссылки SoundCloud в Arsound» в Настройках → Arsound → Оформление и добавьте адреса soundcloud.com в системном окне.':
-    'Pick Arsound. If it is not in the list, turn on “Open SoundCloud links in Arsound” in Settings → Arsound → Looks and add soundcloud.com addresses in the system window.',
   'Можно ли слушать без интернета?': 'Can I listen without the internet?',
-  'Да. Скачанные треки, своя музыка и импортированные файлы играют из памяти телефона. Плейлисты, лайки и обложки библиотеки тоже открываются без сети.':
-    'Yes. Downloaded tracks, your own music and imported files play from the phone’s storage. Playlists, likes and library artwork also open without the network.',
   'Нужен ли компьютер?': 'Do I need a computer?',
-  'Нет. Готовый APK ставится с телефона, а ReVanced Manager собирает патчи прямо на нём. Компьютер нужен только для сборки из исходников.':
-    'No. The ready-made APK installs from the phone, and ReVanced Manager builds the patches right on it. A computer is only needed to build from source.',
   'Где взять': 'Where to get it',
   'Скачать Arsound': 'Download Arsound',
-  'APK каждой версии — в Telegram. Код, патчи и релизы — на GitHub. Ошибки и идеи присылайте в бот.':
-    'The APK for every version is on Telegram. Code, patches and releases are on GitHub. Send bugs and ideas to the bot.',
-  'Неофициальный мод SoundCloud для Android. Не связан с SoundCloud и ReVanced. Бесплатно и с открытым кодом.':
-    'An unofficial SoundCloud mod for Android. Not affiliated with SoundCloud or ReVanced. Free and open source.',
 
   // ===== RimWorld =====
   'Моды для RimWorld — ArPerfidy и небольшие моды': 'RimWorld mods — ArPerfidy and small mods',
@@ -546,38 +448,23 @@ const EN = {
   'где скачать': 'where to get them',
   'все моды': 'every mod',
   'Моды для': 'Mods for',
-  'ArPerfidy — одна большая игра из нескольких частей: рассказчица со своим адом, шпионы, живые поселения и умные бои. Рядом — небольшие моды, которые убирают раздражающее.':
-    'ArPerfidy is one big game in several parts: a storyteller with her own hell, spies, living settlements and smart combat. Next to it — small mods that remove the annoying bits.',
   'Коллекция ArPerfidy': 'ArPerfidy collection',
   'Все моды': 'All mods',
-  'части ArPerfidy': 'ArPerfidy parts',
   'языки': 'languages',
   'Семейство ArPerfidy': 'The ArPerfidy family',
   'рассказчица': 'storyteller',
   'шпионы и допросы': 'spies and interrogations',
   'живые поселения': 'living settlements',
   'умные бои': 'smart combat',
-  'Одно семейство · одна игра': 'One family · one game',
-  'Одна игра из нескольких частей': 'One game in several parts',
-  'Каждая часть работает и сама по себе, но вместе они задуманы как одно целое. Settlements и Minds идут при любом рассказчике; Spies и собственная работа Belial требуют рассказчицу Belial. Проще всего поставить всё сразу коллекцией.':
-    'Each part works on its own, but together they are meant as one whole. Settlements and Minds run under any storyteller; Spies and Belial’s own work need the storyteller Belial. The easiest way is to install everything at once from the collection.',
   'Рассказчица · нужен Harmony': 'Storyteller · needs Harmony',
-  'Рассказчица со своим адом: три уровня жестокости, усиленные рейды, осады с миномётами, псайкеры и режим ответственности с честными сохранениями. Ничего не объявляет — просто делает угрозы умнее.':
-    'A storyteller with her own hell: three brutality levels, stronger raids, sieges with mortars, psykers and an accountability mode with honest saves. She announces nothing — she just makes threats smarter.',
   'Нужна всем частям': 'Required by every part',
   'Шпионы · нужна Belial': 'Spies · needs Belial',
-  'Среди новых поселенцев бывают не те, за кого себя выдают: отравленная еда, испорченные турели, ложные союзники и караваны, которые просят войти. Допрос заключённого с уверенностью 95% говорит, шпион ли он.':
-    'Some new settlers are not who they claim to be: poisoned food, sabotaged turrets, false allies and caravans asking to come in. Interrogating a prisoner tells you with 95% confidence whether he is a spy.',
   'Ложные союзники': 'False allies',
   'Допросы': 'Interrogations',
   'Поселения · нужна Belial': 'Settlements · needs Belial',
-  'Поселения других фракций становятся местами, где живут люди: склады с товаром торговца, кухни, казармы, турели и миномёты. Добыча настоящая — всё, что продавал торговец, лежит внутри.':
-    'Other factions’ settlements become places where people live: stockrooms with the trader’s goods, kitchens, barracks, turrets and mortars. The loot is real — everything the trader sold is inside.',
   'Живые базы': 'Living bases',
   'Настоящая добыча': 'Real loot',
   'Бои · нужна Belial': 'Combat · needs Belial',
-  'Рейдеры читают убойные зоны и обходят их или идут сквозь стену, стреляют с лучшей позиции и не бьют своих. Защитники поселений держат места за укрытиями и выходят только на осаду или внутрь базы.':
-    'Raiders read kill zones and go around them or through the wall, shoot from the best position and do not hit their own. Settlement defenders hold spots behind cover and come out only for a siege or inside the base.',
   'Умные рейды': 'Smart raids',
   'Любой рассказчик': 'Any storyteller',
   'Коллекция': 'Collection',
@@ -587,26 +474,14 @@ const EN = {
   'Открыть коллекцию': 'Open the collection',
   'Небольшие моды': 'Small mods',
   'Убрать раздражающее': 'Remove the annoying bits',
-  'Небольшие моды. Каждый можно ставить отдельно от ArPerfidy.': 'Small mods. Each can be installed without ArPerfidy.',
   'Скорость · нужен Harmony': 'Speed · needs Harmony',
-  'Разрешает скорость 2 и 3 во время опасности: нажмите кнопку скорости дважды, и игра пойдёт быстрее. Новая угроза снова ставит скорость на 1 — это защита от случайного ускорения боя.':
-    'Allows speed 2 and 3 during danger: press the speed button twice and the game runs faster. A new threat sets speed back to 1 — a guard against speeding up a fight by accident.',
   'Не пишет в сохранение': 'Does not touch the save',
   'Перевод · после Odyssey': 'Translation · after Odyssey',
-  'Чинит 13 строк официального русского перевода Odyssey, по которым игра придумывает имена. Имена Гильдии торговцев, гравикораблей и уникального оружия больше не ломаются в логе.':
-    'Fixes 13 lines of the official Russian Odyssey translation that the game uses to invent names. Trader Guild, gravship and unique weapon names no longer break in the log.',
   'Только русский': 'Russian only',
   'Без Harmony': 'No Harmony',
   'Импланты · нужен Harmony': 'Implants · needs Harmony',
-  'Труп на разделочном столе отдаёт импланты и искусственные части, которые можно было бы извлечь операцией. Растворитель смерти становится предметом: его можно вынуть из живого человека и вживить другому.':
-    'A corpse on the butcher table gives back implants and artificial parts that an operation could have removed. The death dissolver becomes an item: it can be taken out of a living person and put into another.',
-  'Можно добавлять в игру': 'Safe to add mid-game',
   'Предметы · режим разработчика': 'Items · development mode',
-  'Кнопка «Переброс» заново бросает черты, имя, качество и материал вещи в тех же пределах, что и игра. Реликвия сохраняет всё, что задала её вера, — меняются только черты.':
-    'The “Reroll” button rolls an item’s traits, name, quality and material again within the same ranges the game uses. A relic keeps everything its ideoligion set — only the traits change.',
   'Менеджер модов · нужен Harmony': 'Mod manager · needs Harmony',
-  'Цветные папки прямо в менеджере модов: соберите набор под игру, включайте и выключайте его одной кнопкой, перетаскивайте моды и делитесь папками. Папки лежат в конфиге, а не в сохранениях.':
-    'Colour folders right in the mod manager: build a set for a playthrough, turn it on and off with one button, drag mods and share folders. Folders live in the config, not in saves.',
   'Steam и локальные моды': 'Steam and local mods',
   'Раньше': 'Earlier',
   'Старые небольшие моды': 'Older small mods',
@@ -633,13 +508,8 @@ const EN = {
   'Соберите порядок': 'Set the order',
   'ArPerfidy ставьте целиком: Belial, Spies, Settlements и Minds. Odyssey Russian Fix включайте после Odyssey. Mod Folders помогает собрать всё это в папки.':
     'Install ArPerfidy whole: Belial, Spies, Settlements and Minds. Turn on Odyssey Russian Fix after Odyssey. Mod Folders helps put all of it into folders.',
-  'Можно добавлять в идущую игру:': 'Safe to add to an ongoing game:',
-  'Speed Please, Item Reroll и Implant Salvage ничего не пишут в сохранение. ArPerfidy и остальные лучше ставить в новую колонию или делать резервную копию сохранения.':
-    'Speed Please, Item Reroll and Implant Salvage write nothing to the save. ArPerfidy and the rest are best started in a new colony, or back up the save first.',
   'Все моды в профиле Steam Workshop': 'All mods on the Steam Workshop profile',
   'Ошибки и идеи': 'Bugs and ideas',
-  'Моды бесплатные, на русском и английском. О проблеме или предложении напишите в Telegram-бот — он же поможет с установкой.':
-    'The mods are free, in Russian and English. Report a problem or an idea to the Telegram bot — it can help with installation too.',
   'Моды для RimWorld. Бесплатно, на русском и английском, с открытым кодом там, где он есть.':
     'Mods for RimWorld. Free, in Russian and English, open source where it exists.',
 
@@ -648,8 +518,6 @@ const EN = {
   'Бот': 'Bot',
   'Поддержка': 'Support',
   'проекты': 'projects',
-  'Заявки, вопросы и донаты принимает бот @ArapplicationsBot в Telegram.':
-    'The @ArapplicationsBot on Telegram takes requests, questions and donations.',
   'Открыть бота': 'Open the bot',
   'Как это работает': 'How it works',
   'Заявки': 'Requests',
@@ -658,41 +526,87 @@ const EN = {
   'поддержка проектов': 'supporting the projects',
   'Ответ': 'Reply',
   'в Telegram': 'on Telegram',
-  'Одна ссылка на всё': 'One link for everything',
-  'Заявка или донат — через бота': 'A request or a donation — through the bot',
-  'Бот собирает заявки по проектам, помогает с установкой и принимает добровольную поддержку.':
-    'The bot collects requests about the projects, helps with installation and accepts voluntary support.',
   'Заявка': 'Request',
   'Идея': 'Idea',
   'Донат': 'Donation',
   'Сообщить о проблеме': 'Report a problem',
-  'Опишите, что сломалось, и приложите подробности: бот передаст заявку разработчику.':
-    'Describe what broke and add the details: the bot passes the request to the developer.',
   'Предложить идею': 'Suggest an idea',
-  'Напишите, чего не хватает или что стоит изменить, — предложения тоже принимаются через бота.':
-    'Write what is missing or what should change — suggestions go through the bot too.',
-  'Задонатить': 'Donate',
-  'Поддержать проекты деньгами можно там же, в боте. Это добровольно: бесплатные проекты остаются бесплатными.':
-    'You can also support the projects with money in the same bot. It is voluntary: the free projects stay free.',
   'Открыть @ArapplicationsBot': 'Open @ArapplicationsBot',
-  'Ошибки, идеи и донаты — в одном месте. Для установки и вопросов бот тоже подходит.':
-    'Bugs, ideas and donations in one place. The bot also helps with installation and questions.',
   'Перейти в бота': 'Go to the bot',
-  'Заявки и добровольные донаты на проекты Ar — через Telegram-бота.':
-    'Requests and voluntary donations for the Ar projects go through the Telegram bot.',
   'Поддержать проекты Ar': 'Support the Ar projects',
-  'Поддержать проекты Ar: заявки, ошибки, идеи и донаты через Telegram-бот @ArapplicationsBot.':
-    'Support the Ar projects: requests, bugs, ideas and donations through the Telegram bot @ArapplicationsBot.',
-  'Заявки, вопросы и добровольные донаты в одном месте — в Telegram-боте @ArapplicationsBot.':
-    'Requests, questions and voluntary donations in one place — in the Telegram bot @ArapplicationsBot.',
 
+  // ===== round 3 (10.12): the PC version of Arsound, offline band =====
+  'На сайте три проекта: ArWi — рабочий стол Windows по вашему вкусу, Arsound — SoundCloud без рекламы для Android и ПК, а ещё моды для RimWorld. Выбирайте любой.':
+    'Three projects live here: ArWi, a Windows desktop set up your way; Arsound, SoundCloud without ads for Android and PC; and mods for RimWorld. Take your pick.',
+  'Android и ПК':
+    'Android and PC',
+  'Плеер для телефона и компьютера, оформление рабочего стола и моды для RimWorld. Объединяет их одно: в них нет рекламы и назойливых предложений.':
+    'A player for your phone and PC, a new look for your desktop and mods for RimWorld. One thing ties them together: no ads and no pushy offers.',
+  'Android и ПК · бесплатно':
+    'Android and PC · free',
+  'Мод для приложения SoundCloud. Убирает рекламу, скачивает треки, проигрывает музыку с устройства, включает «Мою волну» и ищет в YouTube Music то, чего нет в SoundCloud. Скачанное слушается без интернета.':
+    'A mod for the SoundCloud app. It removes ads, downloads tracks, plays music from your device, turns on “My Wave” and searches YouTube Music for what SoundCloud does not have. Downloads play without the internet.',
+  'Сборки в Telegram':
+    'Builds on Telegram',
+  'Android и ПК · Telegram и GitHub':
+    'Android and PC · Telegram and GitHub',
+  'Три проекта одного автора: ArWi — рабочий стол Windows, Arsound — SoundCloud без рекламы на Android и ПК, моды для RimWorld. Arsound и моды бесплатны, ArWi выйдет в Steam.':
+    'Three projects by one author: ArWi, a Windows desktop; Arsound, SoundCloud without ads on Android and PC; mods for RimWorld. Arsound and the mods are free, ArWi is coming to Steam.',
+  'ArWi для Windows, Arsound для Android и ПК, а ещё моды для RimWorld. Выберите проект и откройте его страницу.':
+    'ArWi for Windows, Arsound for Android and PC, and mods for RimWorld. Pick a project and open its page.',
+  'Android и ПК · SoundCloud без рекламы':
+    'Android and PC · SoundCloud without ads',
+  'Arsound — это SoundCloud для Android и компьютера (Windows и Linux), из которого убрали рекламу и предложения подписки. Треки можно скачать и слушать без интернета, добавить свою музыку, включить «Мою волну» и найти в YouTube Music то, чего нет в SoundCloud.':
+    'Arsound is SoundCloud for Android and PC (Windows and Linux) with the ads and subscription offers taken out. Download tracks and play them without the internet, add your own music, turn on “My Wave” and find in YouTube Music what SoundCloud does not have.',
+  'Можно добавить файлы с устройства, указать папку, за которой Arsound будет следить, и перенести плейлисты из Яндекс Музыки, VK и YouTube Music.':
+    'You can add files from your device, point Arsound at a folder to watch, and move playlists over from Yandex Music, VK and YouTube Music.',
+  'Метро, самолёт, дача: скачанная музыка играет из памяти устройства.':
+    'Subway, plane, country house: downloaded music plays from your device’s storage.',
+  'Плейлисты, лайки и обложки открываются без сети':
+    'Playlists, likes and artwork open without a network',
+  'Играет даже при ограниченном или заблокированном интернете':
+    'Plays even when the internet is limited or blocked',
+  'Скачанное остаётся, даже если трек удалили из SoundCloud':
+    'Downloads stay even if the track is removed from SoundCloud',
+  'скачанное играет из файла':
+    'downloads play from the file',
+  'Go и Go+ для скачивания не нужны':
+    'Go and Go+ are not needed to download',
+  'недокачанный трек не считается скачанным':
+    'a half-finished download does not count as downloaded',
+  'Проще всего — готовая сборка из Telegram: APK для Android, установщик или архив для Windows, пакеты для Linux. Версию для Android можно собрать и самому, прямо на телефоне.':
+    'The easiest way is a ready-made build from Telegram: an APK for Android, an installer or archive for Windows, packages for Linux. The Android version can also be built yourself, right on the phone.',
+  'Скачайте сборку':
+    'Download a build',
+  '. На Android установите APK, на компьютере — установщик или архив для Windows и пакет для Linux.':
+    '. On Android install the APK; on a computer use the installer or archive for Windows, or the package for Linux.',
+  'Для Android: соберите сами':
+    'Android: build it yourself',
+  'Для Android нужен 64-битный телефон.':
+    'Android needs a 64-bit phone.',
+  'Версия для компьютера.':
+    'The PC version.',
+  'Windows 10 и 11 (x64, ARM64 и 32-битная) и Linux. Это отдельная программа: вход в SoundCloud тот же, лайки и плейлисты на месте.':
+    'Windows 10 and 11 (x64, ARM64 and 32-bit) and Linux. It is a separate program: the same SoundCloud login, and your likes and playlists are there.',
+  'Да. Скачанные треки, своя музыка и импортированные файлы играют из памяти устройства. Плейлисты, лайки и обложки библиотеки тоже открываются без сети.':
+    'Yes. Downloaded tracks, your own music and imported files play from your device’s storage. Playlists, likes and library artwork open without a network too.',
+  'Сборки для Android и ПК — в Telegram. Код, патчи и релизы — на GitHub. Ошибки и идеи присылайте в бот.':
+    'Builds for Android and PC are on Telegram. Code, patches and releases are on GitHub. Send bugs and ideas to the bot.',
+  'Неофициальный мод SoundCloud для Android и ПК. Не связан с SoundCloud и ReVanced. Бесплатно и с открытым кодом.':
+    'An unofficial SoundCloud mod for Android and PC. Not affiliated with SoundCloud or ReVanced. Free and open source.',
+  'Arsound — SoundCloud без рекламы на Android и ПК':
+    'Arsound — SoundCloud without ads on Android and PC',
+  'Arsound — мод для SoundCloud на Android и ПК (Windows и Linux): без рекламы и подписок, скачивание треков, поиск в YouTube Music, своя музыка, «Моя волна», плеер и темы. Сборки в Telegram, код на GitHub.':
+    'Arsound is a mod for SoundCloud on Android and PC (Windows and Linux): no ads or subscriptions, track downloads, YouTube Music search, your own music, “My Wave”, a player and themes. Builds on Telegram, code on GitHub.',
+  'SoundCloud без рекламы и без подписки Go: скачивание треков, музыка без интернета, «Моя волна» и эквалайзер. Для Android и ПК. Сборки в Telegram, код на GitHub.':
+    'SoundCloud without ads and without a Go subscription: track downloads, music without the internet, “My Wave” and an equaliser. For Android and PC. Builds on Telegram, code on GitHub.',
+  'SoundCloud без рекламы на Android и ПК':
+    'SoundCloud without ads on Android and PC',
   // social cards
   'Свой бар, виджеты, темы, живые обои. Нативное ядро без WebView. Соберите свой стол прямо на сайте.':
     'Its own bar, widgets, themes, live wallpapers. A native core with no WebView. Build your own desktop right on the site.',
   'Почему ArWi, а не аналоги, выход в Steam, ресурсы, кастомизация, стек технологий.':
     'Why ArWi and not the alternatives, the Steam release, resources, customisation, the tech stack.',
-  'Ни рекламы, ни Go: скачивание треков, офлайн-музыка, «Моя волна» и эквалайзер. APK в Telegram, код на GitHub.':
-    'No ads, no Go: track downloads, offline music, “My Wave” and an equaliser. APK on Telegram, code on GitHub.',
 
   // nav labels and the demo clock
   'Ar — на главную': 'Ar — home',
@@ -703,6 +617,135 @@ const EN = {
   'Цель': 'Goal',
   'суббота': 'Saturday',
   '14 ноября 2026': '14 November 2026',
+
+  // ===== plain-language rewrite (09.12): hub, Arsound, RimWorld, support =====
+  'Что вас интересует?': 'What are you looking for?',
+  'Рабочий стол Windows под себя: бар вместо панели задач, виджеты, темы, живые обои.':
+    'A Windows desktop your way: a bar instead of the taskbar, widgets, themes, live wallpapers.',
+  'Небольшие моды и большой ArPerfidy из четырёх частей.': 'Small mods and the big four-part ArPerfidy.',
+  'Или пролистайте вниз: там всё подробнее': 'Or scroll down for the details',
+  'Что здесь есть': 'What’s here',
+  'Приложение для Windows 10 и 11: вместо панели задач свой бар, плюс панели виджетов, темы, живые обои и мини-папки. Написано на C++ без браузера внутри, поэтому почти не нагружает компьютер.':
+    'An app for Windows 10 and 11: your own bar instead of the taskbar, plus widget panels, themes, live wallpapers and mini-folders. Written in C++ with no browser inside, so it barely loads your PC.',
+  'Что у проектов общего': 'What the projects have in common',
+  'Ничего не отвлекает': 'Nothing gets in your way',
+  'В проектах нет ни баннеров, ни рекламных вставок. Arsound и моды RimWorld бесплатны, а ArWi появится в Steam.':
+    'There are no banners and no ad breaks in any of them. Arsound and the RimWorld mods are free, and ArWi is coming to Steam.',
+  'Код Arsound целиком лежит на GitHub, у части модов для RimWorld — тоже. Можно заглянуть внутрь, собрать самому или предложить правку. Код ArWi закрыт.':
+    'All of Arsound’s code is on GitHub, and so is the source of some RimWorld mods. You can look inside, build it yourself or suggest a fix. ArWi’s code is closed.',
+  'Всё делает один человек': 'It is all made by one person',
+  'За всеми проектами стоит один и тот же человек, без студии и команды. Бесплатные проекты делаются для сообщества, а платные помогают продолжать работу.':
+    'The same person is behind every project, with no studio and no team. The free ones are made for the community; the paid ones help keep the work going.',
+  'Новости и связь': 'News and contact',
+  'ArWi, Arsound и моды RimWorld. Все проекты делает один человек.':
+    'ArWi, Arsound and RimWorld mods. One person makes all of the projects.',
+  'ни баннеров, ни вставок в звуке': 'no banners, no audio ads',
+  'Разделы страницы': 'Page sections',
+  'Скачать': 'Download',
+  'Arsound — не отдельный плеер, а настоящий SoundCloud с патчами. Ваш аккаунт, лайки и плейлисты остаются на месте, меняется только то, что мешало.':
+    'Arsound is not a separate player but the real SoundCloud with patches. Your account, likes and playlists stay where they were; only what got in the way changes.',
+  'Без рекламы и подписки': 'No ads, no subscription',
+  'Между треками не играет реклама, баннеров нет, а экраны с предложением SoundCloud Go не появляются. Вкладку Upgrade можно убрать совсем.':
+    'No ads play between tracks, there are no banners, and the SoundCloud Go offer screens never show up. The Upgrade tab can be removed entirely.',
+  'Треки остаются у вас': 'Tracks stay with you',
+  'Треки и целые плейлисты скачиваются в папку': 'Tracks and whole playlists download to the folder',
+  '. Скачанное играет прямо из файла — без сети, без расхода трафика и без ожидания.':
+    '. Downloads play straight from the file — no network, no data use, no waiting.',
+  'Бесконечная подборка под ваш вкус: треки берутся из SoundCloud, Last.fm и Deezer. Она подстраивается под ваши лайки и дослушанные треки и не повторяет один и тот же трек, загруженный заново.':
+    'An endless mix tuned to your taste, with tracks from SoundCloud, Last.fm and Deezer. It adapts to your likes and the tracks you listen to the end, and it does not repeat the same track re-uploaded.',
+  'Эквалайзер с пресетами, преамп, реверб, бас, режимы slowed и sped up, плавные переходы между треками, таймер сна и текст песни.':
+    'An equaliser with presets, preamp, reverb, bass, slowed and sped-up modes, smooth transitions between tracks, a sleep timer and lyrics.',
+  'У темы свои анимации, обои из Wallhaven и Wikimedia Commons, шрифт, значок приложения и оформление карточек. Меняется не только цвет.':
+    'Each theme has its own animations, wallpapers from Wallhaven and Wikimedia Commons, a font, an app icon and card styling. More than just the colour changes.',
+  'Скачали — и интернет не нужен': 'Downloaded it? No internet needed',
+  'ни в звуке, ни баннерами': 'no audio ads, no banners',
+  'SoundCloud выпускается только с 64-битными библиотеками. Если Android слишком старый, есть экспериментальный патч. Обычный SoundCloud удалять не нужно: Arsound ставится рядом как отдельное приложение.':
+    'SoundCloud ships with 64-bit libraries only. If your Android is too old, there is an experimental patch. You do not need to remove the regular SoundCloud: Arsound installs next to it as a separate app.',
+  'ArPerfidy — четыре мода, которые вместе меняют игру: рассказчица Belial, шпионы, живые поселения и более умные бои. Рядом лежат небольшие моды, которые убирают мелкие раздражающие вещи.':
+    'ArPerfidy is four mods that change the game together: the storyteller Belial, spies, living settlements and smarter combat. Next to it sit small mods that remove minor irritations.',
+  'Лучше всего работают вместе': 'Best used together',
+  'Старые моды': 'Older mods',
+  'Четыре мода, которые работают вместе': 'Four mods that work together',
+  'Каждый мод работает и сам по себе, но задуманы они как одно целое. Settlements и Minds подходят к любому рассказчику, а Spies и сама Belial требуют рассказчицу Belial. Проще всего подписаться на всю коллекцию сразу.':
+    'Each mod works on its own, but they were designed as one whole. Settlements and Minds suit any storyteller, while Spies and Belial herself need the storyteller Belial. The easiest way is to subscribe to the whole collection at once.',
+  'Рассказчица со своим адом: на выбор три уровня жестокости, рейды сильнее обычных, осады с миномётами, псайкеры и режим ответственности с честными сохранениями. Она ничего не объявляет — угрозы просто становятся умнее.':
+    'A storyteller with her own hell: three brutality levels to choose from, raids stronger than usual, sieges with mortars, psykers and an accountability mode with honest saves. She announces nothing — threats just get smarter.',
+  'Новые поселенцы бывают не теми, за кого себя выдают: отравленная еда, испорченные турели, ложные союзники и караваны, которые просятся внутрь. Допрос пленника покажет с уверенностью 95%, шпион ли он.':
+    'New settlers are sometimes not who they say they are: poisoned food, sabotaged turrets, false allies and caravans asking to come in. Interrogating a prisoner tells you with 95% confidence whether they are a spy.',
+  'Поселения других фракций оживают: появляются склады с товаром торговца, кухни, казармы, турели и миномёты. Добыча настоящая — всё, что торговец продавал, лежит внутри.':
+    'Other factions’ settlements come alive: stockrooms with the trader’s goods, kitchens, barracks, turrets and mortars. The loot is real — everything the trader was selling is inside.',
+  'Рейдеры замечают убойные зоны и обходят их или прорываются сквозь стену, стреляют с удобной позиции и не задевают своих. Защитники поселений держатся за укрытиями и выходят только на осаду или внутрь базы.':
+    'Raiders notice kill zones and go around them or break through a wall, shoot from a good position and do not hit their own. Settlement defenders stay behind cover and come out only for a siege or inside the base.',
+  'Каждый из этих модов ставится отдельно и не требует ArPerfidy.':
+    'Each of these mods installs on its own and does not need ArPerfidy.',
+  'Позволяет включить скорость 2 и 3, пока колонии что-то угрожает: нажмите кнопку скорости дважды, и игра ускорится. Каждая новая угроза снова сбрасывает скорость на 1, чтобы вы не ускорили бой случайно.':
+    'Lets you use speed 2 and 3 while the colony is under threat: press the speed button twice and the game speeds up. Every new threat resets the speed to 1, so you never speed up a fight by accident.',
+  'Исправляет 13 строк официального русского перевода Odyssey, из которых игра собирает имена. Имена Гильдии торговцев, гравикораблей и уникального оружия больше не ломаются в логе.':
+    'Fixes 13 lines of the official Russian Odyssey translation that the game builds names from. Trader Guild, gravship and unique weapon names no longer break in the log.',
+  'Если разделать труп на столе, из него достаются импланты и искусственные части — всё, что можно было бы извлечь операцией. Растворитель смерти становится обычным предметом: его можно вынуть из живого человека и вживить другому.':
+    'Butcher a corpse on the table and you get the implants and artificial parts an operation could have removed. The death dissolver becomes an ordinary item: it can be taken out of a living person and put into another.',
+  'Кнопка «Переброс» заново определяет черты, имя, качество и материал вещи — в тех же пределах, что и сама игра. У реликвии остаётся всё, что задала её вера, меняются только черты.':
+    'The “Reroll” button rolls an item’s traits, name, quality and material again, within the same ranges as the game itself. A relic keeps everything its ideoligion set — only the traits change.',
+  'Цветные папки прямо в менеджере модов. Соберите набор под нужную игру, включайте и выключайте его одной кнопкой, перетаскивайте моды и делитесь папками. Папки хранятся в конфиге, а не в сохранениях.':
+    'Colour folders right in the mod manager. Build a set for a playthrough, turn it on and off with one button, drag mods around and share your folders. Folders are stored in the config, not in saves.',
+  'Моды бесплатные, на русском и английском. Если нашли ошибку или есть идея, напишите в Telegram-бот: он же поможет с установкой.':
+    'The mods are free, in Russian and English. If you found a bug or have an idea, write to the Telegram bot: it can help with installation too.',
+  'Что-то сломалось, есть идея или хочется поддержать проекты деньгами — всё это делается через Telegram-бота @ArapplicationsBot.':
+    'Something broke, you have an idea, or you want to support the projects with money — all of it goes through the Telegram bot @ArapplicationsBot.',
+  'Всё в одном чате': 'All in one chat',
+  'Всё через одного бота': 'Everything goes through one bot',
+  'В бота можно написать о проблеме или идее, спросить про установку и, если хочется, поддержать проекты деньгами.':
+    'Use the bot to report a problem or an idea, ask about installation and, if you like, support the projects with money.',
+  'Опишите, что пошло не так, и по возможности приложите подробности. Бот передаст сообщение разработчику.':
+    'Describe what went wrong and, if you can, add the details. The bot passes the message on to the developer.',
+  'Напишите, чего не хватает или что стоит изменить: идеи тоже принимаются через бота.':
+    'Write what is missing or what should change: ideas go through the bot too.',
+  'Поддержать деньгами': 'Support with money',
+  'Это тоже делается в боте. Всё добровольно: бесплатные проекты остаются бесплатными, донатите вы или нет.':
+    'This happens in the bot too. It is all voluntary: the free projects stay free whether you donate or not.',
+  'Ошибки, идеи, донаты и вопросы про установку — всё в одном месте.':
+    'Bugs, ideas, donations and installation questions — all in one place.',
+  'Сообщения об ошибках, идеи и добровольные донаты — через Telegram-бота.':
+    'Bug reports, ideas and voluntary donations go through the Telegram bot.',
+  'Поддержать проекты Ar: сообщить об ошибке, предложить идею или отправить донат можно через Telegram-бота @ArapplicationsBot.':
+    'Support the Ar projects: report a bug, suggest an idea or send a donation through the Telegram bot @ArapplicationsBot.',
+  'Ошибки, идеи, вопросы и добровольные донаты — всё в одном Telegram-боте: @ArapplicationsBot.':
+    'Bugs, ideas, questions and voluntary donations — all in one Telegram bot: @ArapplicationsBot.',
+  'Закрыть меню': 'Close menu',
+
+  'ни в одном проекте': 'in any of the projects',
+  'без студии и команды': 'no studio, no team',
+  'Можно написать автору': 'You can write to the author',
+  'ошибки и идеи — в Telegram': 'bugs and ideas — on Telegram',
+  'SoundCloud без рекламы, со скачиванием и поиском в YouTube Music.':
+    'SoundCloud without ads, with downloads and YouTube Music search.',
+  'Моды для RimWorld': 'Mods for RimWorld',
+  'Одни моды добавляют мелкие улучшения для комфортной игры, другие — новый контент. Самый большой из них — ArPerfidy: рассказчица, шпионы, живые поселения и умные бои.':
+    'Some mods add small improvements that make the game more comfortable, others add new content. The biggest is ArPerfidy: a storyteller, spies, living settlements and smart combat.',
+  'Платформы разные, а подход один.': 'The platforms differ, the approach is the same.',
+  'Новости выходят в Telegram, а у модов — в Steam Workshop. Код и вопросы — на GitHub. Если что-то сломалось или чего-то не хватает, напишите.':
+    'News comes out on Telegram, and for the mods on Steam Workshop. Code and questions are on GitHub. If something is broken or missing, just write.',
+  'код и вопросы': 'code and questions',
+  'ошибки, идеи, донаты': 'bugs, ideas, donations',
+  'Если трека нет в SoundCloud': 'If a track is not on SoundCloud',
+  'Под строкой поиска есть переключатель «SoundCloud / Arsound»: вторая половина ищет в YouTube Music треки, альбомы и исполнителей. Найденное можно послушать, скачать в «Импортированное» и добавить в любой плейлист.':
+    'Under the search bar there is a “SoundCloud / Arsound” switch: the second half searches YouTube Music for tracks, albums and artists. You can listen to what it finds, download it to “Imported” and add it to any playlist.',
+  'Частые вопросы': 'Frequently asked questions',
+  'Нашли ошибку? Что делать?': 'Found a bug? What to do?',
+  'Напишите в Telegram-бота': 'Write to the Telegram bot',
+  'и оформите заявку. Опишите, что произошло, и по возможности приложите видео и логи: так ошибку проще найти и исправить.':
+    'and file a request. Describe what happened and, if you can, attach a video and the logs: that makes the bug easier to find and fix.',
+  'Играют ли треки Go+?': 'Do Go+ tracks play?',
+  'Нет. Без подписки SoundCloud отдаёт у таких треков только 30-секундную пробу. Обойти это можно было бы лишь через серверы, на которых Arsound хранил бы чужие треки, а приложение бесплатное и своих серверов не держит. Зато того же исполнителя часто можно найти в YouTube Music: в поиске есть переключатель «SoundCloud / Arsound».':
+    'No. Without a subscription SoundCloud gives only a 30-second preview of such tracks. Getting around that would take servers where Arsound stored other people’s tracks, and the app is free and runs no servers of its own. But the same artist can often be found on YouTube Music: search has a “SoundCloud / Arsound” switch.',
+  'четыре мода вместе': 'four mods together',
+  'оба языка': 'both languages',
+  'Можно выключить в любой момент': 'Can be turned off at any time',
+  'Разделка трупов': 'Butchering',
+  'Растворитель смерти': 'Death dissolver',
+  'Про сохранения.': 'About saves.',
+  'Speed Please, Item Reroll и Mod Folders можно включать и выключать в любой момент. ArPerfidy лучше ставить в новую колонию: убирать его из идущего сохранения небезопасно.':
+    'Speed Please, Item Reroll and Mod Folders can be turned on and off at any time. ArPerfidy is best started in a new colony: removing it from a running save is not safe.',
 };
 
 // texts built from parts: [pattern, function returning the English text]
@@ -800,9 +843,20 @@ function applyMeta() {
   const ogD = document.querySelector('meta[property="og:description"]');
   if (ogD) ogD.content = LANG === 'en' ? toEn(META_RU.ogDesc) : META_RU.ogDesc;
   document.querySelectorAll('.lang button').forEach(b => b.classList.toggle('on', b.dataset.lang === LANG));
-  const ink = document.querySelector('.lang .lang-ink');
-  const on = document.querySelector('.lang button.on');
-  if (ink && on) { ink.style.width = on.offsetWidth + 'px'; ink.style.transform = `translateX(${on.offsetLeft - 3}px)`; }
+  placeInk();
+}
+// the switch's highlight is measured once per frame, not while the script runs: reading offsetWidth there forced a full layout
+// of the page in the middle of loading
+let inkQueued = false;
+function placeInk() {
+  if (inkQueued) return;
+  inkQueued = true;
+  requestAnimationFrame(() => {
+    inkQueued = false;
+    const ink = document.querySelector('.lang .lang-ink');
+    const on = document.querySelector('.lang button.on');
+    if (ink && on) { ink.style.width = on.offsetWidth + 'px'; ink.style.transform = `translateX(${on.offsetLeft - 3}px)`; }
+  });
 }
 function setLang(lang) {
   if (lang === LANG) return;

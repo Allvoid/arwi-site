@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Arsound — SoundCloud без рекламы на Android</title>
-<meta name="description" content="Arsound — мод для SoundCloud на Android: без рекламы и подписок, скачивание треков, своя музыка, «Моя волна», плеер и темы. APK в Telegram, код на GitHub.">
-<meta property="og:title" content="Arsound — SoundCloud без рекламы на Android">
-<meta property="og:description" content="Ни рекламы, ни Go: скачивание треков, офлайн-музыка, «Моя волна» и эквалайзер. APK в Telegram, код на GitHub.">
+<title>Arsound — SoundCloud без рекламы на Android и ПК</title>
+<meta name="description" content="Arsound — мод для SoundCloud на Android и ПК (Windows и Linux): без рекламы и подписок, скачивание треков, поиск в YouTube Music, своя музыка, «Моя волна», плеер и темы. Сборки в Telegram, код на GitHub.">
+<meta property="og:title" content="Arsound — SoundCloud без рекламы на Android и ПК">
+<meta property="og:description" content="SoundCloud без рекламы и без подписки Go: скачивание треков, музыка без интернета, «Моя волна» и эквалайзер. Для Android и ПК. Сборки в Telegram, код на GitHub.">
 <meta property="og:image" content="assets/og.jpg">
 <meta name="theme-color" content="#1b1f27">
 <meta name="color-scheme" content="dark">
@@ -17,7 +17,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@200;400;500;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@200;400;500;700&display=swap" rel="stylesheet"></noscript>
 <script>document.documentElement.classList.add("js");try{if(localStorage.getItem("arwi-lang")!=="ru")document.documentElement.classList.add("i18n-wait")}catch(e){document.documentElement.classList.add("i18n-wait")}setTimeout(function(){document.documentElement.classList.remove("i18n-wait")},2500)</script>
-<link rel="stylesheet" href="css/style.css?v=31">
+<link rel="stylesheet" href="css/style.css?v=34">
 </head>
 <body class="project-page">
 
@@ -41,21 +41,20 @@
 <main id="main">
 
 <!-- ============ HERO ============ -->
-<section class="hero project-hero">
+<section class="hero project-hero" data-pause-offscreen>
   <div class="hero-bg hub-bg" aria-hidden="true"></div>
   <div class="hero-inner">
     <div class="hero-text">
-      <span class="pill reveal"><span class="dot"></span> Android · SoundCloud без рекламы</span>
+      <span class="pill reveal"><span class="dot"></span> Android и ПК · SoundCloud без рекламы</span>
       <h1 class="reveal">SoundCloud <span class="grad">без рекламы</span></h1>
-      <p class="lead reveal">Мод для SoundCloud на Android: ни рекламы, ни предложений подписки. Скачивайте треки, слушайте без интернета, добавляйте свою музыку и включайте «Мою волну».</p>
+      <p class="lead reveal">Arsound — это SoundCloud для Android и компьютера (Windows и Linux), из которого убрали рекламу и предложения подписки. Треки можно скачать и слушать без интернета, добавить свою музыку, включить «Мою волну» и найти в YouTube Music то, чего нет в SoundCloud.</p>
       <div class="hero-cta reveal">
-        <a class="btn btn-accent" href="https://t.me/arsound_git" target="_blank" rel="noopener">Скачать APK</a>
+        <a class="btn btn-accent" href="https://t.me/arsound_git" target="_blank" rel="noopener">Скачать</a>
         <a class="btn btn-ghost" href="https://github.com/Allvoid/arsound" target="_blank" rel="noopener">Исходный код</a>
       </div>
       <ul class="hero-facts reveal">
-        <li><b>Без рекламы</b><span>ни баннеров, ни аудио</span></li>
+        <li><b>Без рекламы</b><span>ни баннеров, ни вставок в звуке</span></li>
         <li><b>Офлайн</b><span>скачанное играет без сети</span></li>
-        <li><b>Своя музыка</b><span>файлы с телефона</span></li>
         <li><b>Открытый код</b><span>на GitHub</span></li>
       </ul>
     </div>
@@ -63,7 +62,7 @@
       <div class="phone-wrap">
         <div class="phone">
           <div class="phone-screen">
-            <svg class="phone-logo" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 13h25"/><path d="M22 13c-1 10-5 16-11 21"/><path d="M17 22c8 0 12 3 12 9 0 4-2 7-5 9"/></svg>
+            <svg class="phone-logo" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"><circle cx="24" cy="24" r="19"/><path d="M20 16.5v15l12-7.5z" fill="currentColor"/></svg>
             <div class="phone-wave" data-pause-offscreen><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
             <span class="phone-caption">Arsound</span>
             <div class="phone-bar"><i></i></div>
@@ -76,20 +75,22 @@
   </div>
 </section>
 
+<nav class="subnav" aria-label="Разделы страницы"><div class="subnav-in"><a href="#features">Возможности</a><a href="#offline">Офлайн</a><a href="#install">Установка</a><a href="#faq">Вопросы</a><a href="#download">Скачать</a></div></nav>
+
 <!-- ============ FEATURES ============ -->
 <section class="section" id="features">
   <div class="wrap">
     <p class="kicker reveal">Возможности</p>
     <h2 class="reveal">Больше, чем «без рекламы»</h2>
-    <p class="sub reveal">Arsound — не отдельный плеер, а патчи к настоящему SoundCloud. Приложение, аккаунт, лайки и плейлисты остаются вашими; меняется то, что мешает.</p>
+    <p class="sub reveal">Arsound — не отдельный плеер, а настоящий SoundCloud с патчами. Ваш аккаунт, лайки и плейлисты остаются на месте, меняется только то, что мешало.</p>
 
     <div class="feature-grid">
       <article class="awin feat reveal">
         <div class="awin-head"><span class="awin-dot" style="--c:#6cb2f5"></span><span class="awin-title">Реклама</span><i></i><i></i><i></i></div>
         <div class="awin-body">
           <div class="feat-ico"><svg viewBox="0 0 24 24"><path d="M4 9v6h3l5 4V5L7 9H4Z"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/><path d="m3 3 18 18"/></svg></div>
-          <h3>Без рекламы и Go</h3>
-          <p>Ни аудиорекламы между треками, ни баннеров, ни экранов подписки. Вкладку Upgrade можно убрать совсем.</p>
+          <h3>Без рекламы и подписки</h3>
+          <p>Между треками не играет реклама, баннеров нет, а экраны с предложением SoundCloud Go не появляются. Вкладку Upgrade можно убрать совсем.</p>
         </div>
       </article>
 
@@ -97,8 +98,8 @@
         <div class="awin-head"><span class="awin-dot" style="--c:#6cb2f5"></span><span class="awin-title">Скачивание</span><i></i><i></i><i></i></div>
         <div class="awin-body">
           <div class="feat-ico"><svg viewBox="0 0 24 24"><path d="M12 3v11M7 10l5 5 5-5"/><path d="M4 17v3h16v-3"/></svg></div>
-          <h3>Треки навсегда</h3>
-          <p>Скачивайте треки и целые плейлисты в <code>Музыка/Arsound</code>. Скачанное играет из файла — без сети, трафика и ожидания.</p>
+          <h3>Треки остаются у вас</h3>
+          <p>Треки и целые плейлисты скачиваются в папку <code>Музыка/Arsound</code>. Скачанное играет прямо из файла — без сети, без расхода трафика и без ожидания.</p>
         </div>
       </article>
 
@@ -107,7 +108,7 @@
         <div class="awin-body">
           <div class="feat-ico"><svg viewBox="0 0 24 24"><path d="M9 18V6l10-2v12"/><circle cx="6" cy="18" r="3"/><circle cx="16" cy="16" r="3"/></svg></div>
           <h3>Своя музыка</h3>
-          <p>Импорт файлов с телефона, папка-наблюдатель и перенос плейлистов из Яндекс Музыки, VK и YouTube Music.</p>
+          <p>Можно добавить файлы с устройства, указать папку, за которой Arsound будет следить, и перенести плейлисты из Яндекс Музыки, VK и YouTube Music.</p>
         </div>
       </article>
 
@@ -116,7 +117,7 @@
         <div class="awin-body">
           <div class="feat-ico"><svg viewBox="0 0 24 24"><path d="M4 9v6M8 6v12M12 3v18M16 7v10M20 9v6"/></svg></div>
           <h3>«Моя волна»</h3>
-          <p>Бесконечная подборка по вкусу из SoundCloud, Last.fm и Deezer. Учится на лайках и дослушанных треках, не повторяет перезаливы.</p>
+          <p>Бесконечная подборка под ваш вкус: треки берутся из SoundCloud, Last.fm и Deezer. Она подстраивается под ваши лайки и дослушанные треки и не повторяет один и тот же трек, загруженный заново.</p>
         </div>
       </article>
 
@@ -125,7 +126,7 @@
         <div class="awin-body">
           <div class="feat-ico"><svg viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2.5"/><circle cx="10" cy="17" r="2.5"/></svg></div>
           <h3>Звук под себя</h3>
-          <p>Пресеты эквалайзера, преамп, slowed и sped up, реверб, бас, плавные переходы, таймер сна и текст песни.</p>
+          <p>Эквалайзер с пресетами, преамп, реверб, бас, режимы slowed и sped up, плавные переходы между треками, таймер сна и текст песни.</p>
         </div>
       </article>
 
@@ -134,7 +135,16 @@
         <div class="awin-body">
           <div class="feat-ico"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18c1 0 1.6-.8 1.6-1.6 0-.5-.2-.8-.4-1.1-.3-.3-.4-.7-.4-1.1 0-.9.7-1.6 1.6-1.6H16a5 5 0 0 0 5-5C21 6.6 17 3 12 3Z"/><circle cx="7.5" cy="11" r="1.3"/><circle cx="10" cy="7.3" r="1.3"/><circle cx="14.5" cy="7.3" r="1.3"/></svg></div>
           <h3>Свои темы</h3>
-          <p>Свои анимации, обои из Wallhaven и Wikimedia Commons, шрифт, иконка и карточки. Каждая тема меняет не только цвет.</p>
+          <p>У темы свои анимации, обои из Wallhaven и Wikimedia Commons, шрифт, значок приложения и оформление карточек. Меняется не только цвет.</p>
+        </div>
+      </article>
+
+      <article class="awin feat feat-wide-card reveal">
+        <div class="awin-head"><span class="awin-dot" style="--c:#6cb2f5"></span><span class="awin-title">Поиск</span><i></i><i></i><i></i></div>
+        <div class="awin-body">
+          <div class="feat-ico"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></div>
+          <h3>Если трека нет в SoundCloud</h3>
+          <p>Под строкой поиска есть переключатель «SoundCloud / Arsound»: вторая половина ищет в YouTube Music треки, альбомы и исполнителей. Найденное можно послушать, скачать в «Импортированное» и добавить в любой плейлист.</p>
         </div>
       </article>
     </div>
@@ -145,22 +155,21 @@
 <section class="section section-alt" id="offline">
   <div class="wrap">
     <div class="spot-band reveal">
-      <div>
+      <div class="spot-text">
         <p class="kicker">Офлайн</p>
-        <h2>Скачал — и не зависишь от сети</h2>
-        <p>Метро, самолёт, дача с плохим сигналом: музыка остаётся. Arsound хранит файлы на телефоне и открывает библиотеку из памяти, а не из сети.</p>
+        <h2>Скачали — и интернет не нужен</h2>
+        <p class="spot-lead">Метро, самолёт, дача: скачанная музыка играет из памяти устройства.</p>
         <ul class="ticks">
-          <li>Плейлисты, лайки и обложки библиотеки открываются без интернета</li>
-          <li>Следующий трек загружается заранее: даже при плохом соединении вы не заметите разницы</li>
-          <li>Скачанное играет и при глушении или блокировке интернета</li>
-          <li>Скачанное не удаляется, даже если трек удалён с сервиса</li>
+          <li>Плейлисты, лайки и обложки открываются без сети</li>
+          <li>Играет даже при ограниченном или заблокированном интернете</li>
+          <li>Скачанное остаётся, даже если трек удалили из SoundCloud</li>
         </ul>
       </div>
       <div class="spot-art" aria-hidden="true">
-        <div class="spot-cell hot"><b>Без сети</b><span>скачанные треки и своя музыка играют из файла</span></div>
-        <div class="spot-cell"><b>Без рекламы</b><span>ни аудио, ни баннеров, ни Go</span></div>
-        <div class="spot-cell"><b>Без подписки</b><span>скачивание работает без Go и Go+</span></div>
-        <div class="spot-cell hot"><b>Без потерь</b><span>неудачная загрузка не считается скачанной</span></div>
+        <div class="spot-cell"><span class="sc-ico"><svg viewBox="0 0 24 24"><path d="M2 8.8a15 15 0 0 1 4.2-2.6M22 8.8a15 15 0 0 0-7.4-3.7M5.5 12.6a10 10 0 0 1 3-1.8M18.5 12.6a10 10 0 0 0-3.2-1.9M9 16.2a5 5 0 0 1 6 0"/><circle cx="12" cy="19.5" r=".6"/><path d="m3 3 18 18"/></svg></span><b>Без сети</b><span class="sc-txt">скачанное играет из файла</span></div>
+        <div class="spot-cell"><span class="sc-ico"><svg viewBox="0 0 24 24"><path d="M4 9v6h3l5 4V5L7 9H4Z"/><path d="m16 9 5 6M21 9l-5 6"/></svg></span><b>Без рекламы</b><span class="sc-txt">ни в звуке, ни баннерами</span></div>
+        <div class="spot-cell"><span class="sc-ico"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2.5"/><path d="M3 10.5h18M6.5 15h3"/><path d="m4 20 16-16"/></svg></span><b>Без подписки</b><span class="sc-txt">Go и Go+ для скачивания не нужны</span></div>
+        <div class="spot-cell"><span class="sc-ico"><svg viewBox="0 0 24 24"><path d="M12 3 5 6v5c0 4.6 2.9 8 7 10 4.1-2 7-5.4 7-10V6l-7-3Z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg></span><b>Без потерь</b><span class="sc-txt">недокачанный трек не считается скачанным</span></div>
       </div>
     </div>
   </div>
@@ -171,18 +180,18 @@
   <div class="wrap">
     <p class="kicker reveal">Установка</p>
     <h2 class="reveal">Как установить</h2>
-    <p class="sub reveal">Проще всего — готовый APK из Telegram. Собрать самому можно прямо на телефоне, без компьютера.</p>
+    <p class="sub reveal">Проще всего — готовая сборка из Telegram: APK для Android, установщик или архив для Windows, пакеты для Linux. Версию для Android можно собрать и самому, прямо на телефоне.</p>
 
     <ol class="steps">
       <li class="reveal">
         <div>
-          <h3>Скачайте APK</h3>
-          <p>Готовые сборки каждой версии лежат в Telegram-канале <a href="https://t.me/arsound_git" target="_blank" rel="noopener">t.me/arsound_git</a>. Установите файл как обычное приложение.</p>
+          <h3>Скачайте сборку</h3>
+          <p>Готовые сборки каждой версии лежат в Telegram-канале <a href="https://t.me/arsound_git" target="_blank" rel="noopener">t.me/arsound_git</a>. На Android установите APK, на компьютере — установщик или архив для Windows и пакет для Linux.</p>
         </div>
       </li>
       <li class="reveal">
         <div>
-          <h3>Или соберите сами</h3>
+          <h3>Для Android: соберите сами</h3>
           <p>Установите <a href="https://github.com/ReVanced/revanced-manager/releases" target="_blank" rel="noopener">ReVanced Manager</a> и <a href="https://github.com/ReVanced/revanced-manager-downloaders/releases" target="_blank" rel="noopener">загрузчики</a>. В «Патчах» добавьте ссылку <code>https://raw.githubusercontent.com/Allvoid/arsound/main/patches.json</code>.</p>
         </div>
       </li>
@@ -194,7 +203,8 @@
       </li>
     </ol>
 
-    <p class="install-note reveal"><b>Нужен 64-битный телефон.</b> SoundCloud выходит только с 64-битными библиотеками. Если ваша версия Android старее поддерживаемой, есть экспериментальный патч. Оригинальный SoundCloud удалять не нужно: Arsound встаёт отдельным приложением.</p>
+    <p class="install-note reveal"><b>Для Android нужен 64-битный телефон.</b> SoundCloud выпускается только с 64-битными библиотеками. Если Android слишком старый, есть экспериментальный патч. Обычный SoundCloud удалять не нужно: Arsound ставится рядом как отдельное приложение.</p>
+    <p class="install-note reveal"><b>Версия для компьютера.</b> Windows 10 и 11 (x64, ARM64 и 32-битная) и Linux. Это отдельная программа: вход в SoundCloud тот же, лайки и плейлисты на месте.</p>
     <p class="more-link reveal"><a href="https://github.com/Allvoid/arsound/releases/latest" target="_blank" rel="noopener">Подробная инструкция в последнем релизе</a></p>
   </div>
 </section>
@@ -203,7 +213,7 @@
 <section class="section section-alt" id="faq">
   <div class="wrap">
     <p class="kicker reveal">Вопросы</p>
-    <h2 class="reveal">Коротко о частом</h2>
+    <h2 class="reveal">Частые вопросы</h2>
 
     <div class="faq reveal">
       <details>
@@ -211,32 +221,32 @@
         <p>Откройте Настройки → Arsound → Обновления и данные → «Сбросить данные SoundCloud». Сброс займёт несколько секунд. Вход в аккаунт, настройки Arsound и импортированная музыка сохранятся.</p>
       </details>
       <details>
-        <summary>Android спрашивает, чем открыть ссылку SoundCloud</summary>
-        <p>Выберите Arsound. Если он не появляется в списке, включите «Открывать ссылки SoundCloud в Arsound» в Настройках → Arsound → Оформление и добавьте адреса soundcloud.com в системном окне.</p>
+        <summary>Нашли ошибку? Что делать?</summary>
+        <p>Напишите в Telegram-бота <a href="https://t.me/ArapplicationsBot" target="_blank" rel="noopener">@ArapplicationsBot</a> и оформите заявку. Опишите, что произошло, и по возможности приложите видео и логи: так ошибку проще найти и исправить.</p>
       </details>
       <details>
         <summary>Можно ли слушать без интернета?</summary>
-        <p>Да. Скачанные треки, своя музыка и импортированные файлы играют из памяти телефона. Плейлисты, лайки и обложки библиотеки тоже открываются без сети.</p>
+        <p>Да. Скачанные треки, своя музыка и импортированные файлы играют из памяти устройства. Плейлисты, лайки и обложки библиотеки тоже открываются без сети.</p>
       </details>
       <details>
-        <summary>Нужен ли компьютер?</summary>
-        <p>Нет. Готовый APK ставится с телефона, а ReVanced Manager собирает патчи прямо на нём. Компьютер нужен только для сборки из исходников.</p>
+        <summary>Играют ли треки Go+?</summary>
+        <p>Нет. Без подписки SoundCloud отдаёт у таких треков только 30-секундную пробу. Обойти это можно было бы лишь через серверы, на которых Arsound хранил бы чужие треки, а приложение бесплатное и своих серверов не держит. Зато того же исполнителя часто можно найти в YouTube Music: в поиске есть переключатель «SoundCloud / Arsound».</p>
       </details>
     </div>
   </div>
 </section>
 
 <!-- ============ CTA ============ -->
-<section class="section">
+<section class="section" id="download">
   <div class="wrap">
     <div class="cta-band reveal">
       <div>
         <p class="kicker">Где взять</p>
         <h2>Скачать Arsound</h2>
-        <p>APK каждой версии — в Telegram. Код, патчи и релизы — на GitHub. Ошибки и идеи присылайте в бот.</p>
+        <p>Сборки для Android и ПК — в Telegram. Код, патчи и релизы — на GitHub. Ошибки и идеи присылайте в бот.</p>
       </div>
       <div class="cta-actions">
-        <a class="btn btn-accent" href="https://t.me/arsound_git" target="_blank" rel="noopener">Скачать APK</a>
+        <a class="btn btn-accent" href="https://t.me/arsound_git" target="_blank" rel="noopener">Скачать</a>
         <a class="btn btn-ghost" href="https://github.com/Allvoid/arsound" target="_blank" rel="noopener">GitHub</a>
         <a class="btn btn-ghost" href="https://t.me/ArapplicationsBot" target="_blank" rel="noopener">@ArapplicationsBot</a>
       </div>
@@ -268,13 +278,13 @@
 <footer class="footer">
   <div class="wrap foot">
     <a class="brand" href="index.html"><span class="logo-mark"></span><span>Ar</span></a>
-    <p>Неофициальный мод SoundCloud для Android. Не связан с SoundCloud и ReVanced. Бесплатно и с открытым кодом.</p>
-    <nav class="foot-links"><a href="index.html">Проекты</a><a href="arwi.html">ArWi</a><a href="rimworld.html">RimWorld</a></nav>
+    <p>Неофициальный мод SoundCloud для Android и ПК. Не связан с SoundCloud и ReVanced. Бесплатно и с открытым кодом.</p>
+    <nav class="foot-links" aria-label="Разделы сайта"><a href="index.html">Проекты</a><a href="arwi.html">ArWi</a><a href="rimworld.html">RimWorld</a><a href="support.html">Поддержать</a></nav>
     <a href="https://t.me/arsound_git" target="_blank" rel="noopener">t.me/arsound_git</a>
   </div>
 </footer>
 
-<script src="js/i18n.js?v=31"></script>
-<script src="js/site.js?v=30"></script>
+<script src="js/i18n.js?v=34"></script>
+<script src="js/site.js?v=34"></script>
 </body>
 </html>
