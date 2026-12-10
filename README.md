@@ -155,3 +155,16 @@ serving, it just opens the site).
 ## Publishing
 
 GitHub Pages from the `main` branch, root folder.
+
+Since 10.12.2026 the real site lives on the owner's server, `https://arapplications.ru` (`201.58.188.115`); GitHub Pages
+gets redirect stubs instead (see the plan `C:\Ar\arapplications-plan-2026-12-10.md`).
+
+## Deploy
+
+Run `deploy.cmd` to upload this folder to `201.58.188.115` as `root` (key `%USERPROFILE%\.ssh\vpn144_main_ed25519`).
+It tars the folder over SSH, excluding `.git`, `.claude`, `serve.cmd`, `deploy.cmd`, `README.md` and `*.log`, unpacks
+into `/var/www/arapplications.new` and only then swaps it with the live `/var/www/arapplications`; a failed upload
+leaves the live site untouched. Caddy serves the folder and proxies `/api/*` to the reports receiver on
+`127.0.0.1:8090`; `404.html` is the error page.
+
+Preview the same files locally with `serve.cmd` before deploying.
